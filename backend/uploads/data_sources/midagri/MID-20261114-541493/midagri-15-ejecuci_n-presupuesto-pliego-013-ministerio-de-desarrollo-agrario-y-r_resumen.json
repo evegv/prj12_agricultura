@@ -1,0 +1,176 @@
+{
+  "registros": 369,
+  "columnas": [
+    "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO",
+    "Unnamed: 1",
+    "Unnamed: 2",
+    "Unnamed: 3",
+    "Unnamed: 4",
+    "Unnamed: 5"
+  ],
+  "muestra": [
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "PERIODO: ENERO - 31 DE DICIEMBRE DE 2020",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "",
+      "Unnamed: 4": "",
+      "Unnamed: 5": ""
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "(EN SOLES)",
+      "Unnamed: 1": "",
+      "Unnamed: 2": "",
+      "Unnamed: 3": "",
+      "Unnamed: 4": "",
+      "Unnamed: 5": ""
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "Pliego / Unidades Ejecutoras / Producto - Proyecto",
+      "Unnamed: 1": "PIM.",
+      "Unnamed: 2": "Certificado",
+      "Unnamed: 3": "Devengado.",
+      "Unnamed: 4": "Avance %.",
+      "Unnamed: 5": "NO DEVENGADO."
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "013. M. DE AGRICULTURA Y RIEGO",
+      "Unnamed: 1": "2568522632",
+      "Unnamed: 2": "2264856938.2500005",
+      "Unnamed: 3": "2039971214.240001",
+      "Unnamed: 4": "79.42196766440645",
+      "Unnamed: 5": "528551417.7600002"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "1.RECURSOS ORDINARIOS",
+      "Unnamed: 1": "1858437683",
+      "Unnamed: 2": "1732803612.0100005",
+      "Unnamed: 3": "1625386601.4100003",
+      "Unnamed: 4": "87.45983878169142",
+      "Unnamed: 5": "233051081.59000003"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 1 1 FUNCIONARIOS ELEGIDOS POR ELECCION POLITICA",
+      "Unnamed: 1": "0",
+      "Unnamed: 2": "0",
+      "Unnamed: 3": "0",
+      "Unnamed: 4": "0",
+      "Unnamed: 5": "0"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 1 2 PERSONAL ADMINISTRATIVO NOMBRADO (REGIMEN PUBLICO)",
+      "Unnamed: 1": "2231191",
+      "Unnamed: 2": "2231191",
+      "Unnamed: 3": "1544027.8199999998",
+      "Unnamed: 4": "69.20195626461383",
+      "Unnamed: 5": "687163.1799999999"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 1 3 PERSONAL CON CONTRATO A PLAZO FIJO (REGIMEN LABORAL PUBLICO)",
+      "Unnamed: 1": "146891",
+      "Unnamed: 2": "146891",
+      "Unnamed: 3": "140984",
+      "Unnamed: 4": "95.97865083633442",
+      "Unnamed: 5": "5906.999999999999"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 1 4 PERSONAL CON CONTRATO A PLAZO INDETERMINADO (REGIMEN LABORAL PRIVADO)",
+      "Unnamed: 1": "9361490",
+      "Unnamed: 2": "7631644",
+      "Unnamed: 3": "7575829.819999998",
+      "Unnamed: 4": "80.92547041122725",
+      "Unnamed: 5": "1785660.18"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 1 7 FUNCIONARIOS DE ALTA DIRECCIÓN DE LAS ENTIDADES",
+      "Unnamed: 1": "1372480",
+      "Unnamed: 2": "1372480",
+      "Unnamed: 3": "1298796.66",
+      "Unnamed: 4": "94.63137240615528",
+      "Unnamed: 5": "73683.34000000003"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 1 2 1 ASIGNACION A FONDOS PARA PERSONAL",
+      "Unnamed: 1": "8169736",
+      "Unnamed: 2": "8169736",
+      "Unnamed: 3": "8169044.68",
+      "Unnamed: 4": "99.99153803745922",
+      "Unnamed: 5": "691.320000000007"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 8 1 1 OBREROS PERMANENTES",
+      "Unnamed: 1": "32369",
+      "Unnamed: 2": "32369",
+      "Unnamed: 3": "32335.04",
+      "Unnamed: 4": "99.89508480336124",
+      "Unnamed: 5": "33.95999999999731"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 1 1 GRATIFICACIONES",
+      "Unnamed: 1": "2143125",
+      "Unnamed: 2": "1366836",
+      "Unnamed: 3": "1348895.9400000002",
+      "Unnamed: 4": "62.94060962379704",
+      "Unnamed: 5": "794229.0599999998"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 1 2 AGUINALDOS",
+      "Unnamed: 1": "558100",
+      "Unnamed: 2": "554800",
+      "Unnamed: 3": "353094.46",
+      "Unnamed: 4": "63.267238846084936",
+      "Unnamed: 5": "205005.54"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 1 3 BONIFICACION POR ESCOLARIDAD",
+      "Unnamed: 1": "820359",
+      "Unnamed: 2": "819759",
+      "Unnamed: 3": "248799.6",
+      "Unnamed: 4": "30.32813682790096",
+      "Unnamed: 5": "571559.4"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 2 1 COMPENSACION POR TIEMPO DE SERVICIOS (CTS)",
+      "Unnamed: 1": "1357965",
+      "Unnamed: 2": "1026980.98",
+      "Unnamed: 3": "972950.6999999998",
+      "Unnamed: 4": "71.64770078757552",
+      "Unnamed: 5": "385014.30000000005"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 3 1 ASIGNACION POR CUMPLIR 25 O 30 AÑOS",
+      "Unnamed: 1": "9628",
+      "Unnamed: 2": "9628",
+      "Unnamed: 3": "0",
+      "Unnamed: 4": "0",
+      "Unnamed: 5": "9628"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 3 3 COMPENSACION VACACIONAL (VACACIONES TRUNCAS)",
+      "Unnamed: 1": "186879",
+      "Unnamed: 2": "175199.21",
+      "Unnamed: 3": "162176.52",
+      "Unnamed: 4": "86.78156454176231",
+      "Unnamed: 5": "24702.480000000003"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 3 98 OTROS GASTOS DE PERSONAL",
+      "Unnamed: 1": "0",
+      "Unnamed: 2": "0",
+      "Unnamed: 3": "0",
+      "Unnamed: 4": "0",
+      "Unnamed: 5": "0"
+    },
+    {
+      "EJECUCION PRESUPUESTARIA  DEL PLIEGO 013: FUENTE DE FINANCIAMIENTO": "21 1 9 3 99 OTRAS OCASIONALES",
+      "Unnamed: 1": "951808",
+      "Unnamed: 2": "400000",
+      "Unnamed: 3": "41238.29",
+      "Unnamed: 4": "4.33262695837816",
+      "Unnamed: 5": "910569.71"
+    }
+  ],
+  "hoja": "Clasificadores",
+  "formato": "xlsx",
+  "error_lectura": null
+}

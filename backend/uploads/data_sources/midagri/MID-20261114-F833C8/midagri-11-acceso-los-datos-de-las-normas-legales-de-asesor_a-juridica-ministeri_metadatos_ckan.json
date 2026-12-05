@@ -1,0 +1,50 @@
+{
+  "id": "89b61a71-0325-4fd2-b439-386adea5bd33",
+  "name": "midagri-11-acceso-los-datos-de-las-normas-legales-de-asesoría-juridica-ministerio-de",
+  "title": "MIDAGRI-11: Acceso a los datos de las normas legales de asesoría juridica  [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Acceso a los datos de las normas legales de asesoría juridica&nbsp;del Ministerio de Desarrollo Agrario y Riego MIDAGRI</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-11-acceso-los-datos-de-las-normas-legales-de-asesor%C3%ADa-juridica-ministerio-de",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mié, 06/03/2026 - 20:20",
+  "metadata_created": "Lun, 12/18/2023 - 16:36",
+  "metadata_modified": "Mié, 06/03/2026 - 20:20",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "a0ad3e70-9484-4354-9034-da659287ec2a",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/da_ogaj_v2_0.csv",
+      "description": "<p>Acceso a datos de la información de asesoría juridica 2023-2024 del Ministerio de Desarrollo Agrario y Riego - MIDAGRI.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 20:21",
+      "name": "MIDAGRI-11.1: Acceso a datos de la información de asesoría juridica 2023-2024 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "286.64 KB",
+      "created": "Lun, 12/18/2023 - 16:38",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 20:21"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

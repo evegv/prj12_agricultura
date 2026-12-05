@@ -1,0 +1,50 @@
+{
+  "id": "aed43634-9fc5-4376-87fd-7bf3907b463e",
+  "name": "midagri-16-plan-anual-de-transferencias-de-competencias-sectoriales-los-gobierno-regionales",
+  "title": "MIDAGRI-16: Plan Anual de Transferencias de Competencias Sectoriales A los Gobierno Regionales y Locales del Año 2020",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Cronograma y responsables&nbsp;del Plan Anual de Transferencias de Competencias&nbsp;Sectoriales a los Gobiernos&nbsp;Regionales y Locales del&nbsp;2020</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-16-plan-anual-de-transferencias-de-competencias-sectoriales-los-gobierno-regionales",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mar, 06/23/2026 - 15:21",
+  "metadata_created": "Lun, 01/18/2021 - 16:18",
+  "metadata_modified": "Mar, 06/23/2026 - 15:21",
+  "creator_user_id": "a041daf3-9d9c-4726-956a-b4b1e83c0ae8",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "943da1f5-9a16-49aa-998e-5769cdf95497",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Plan%20Anual%20de%20Transferencias%20de%20competencias%20sectoriales%202020.csv",
+      "description": "<h2>Cronograma y responsables del Plan Anual de Transferencias de Competencias Sectoriales a los Gobiernos Regionales y Locales del 2020&nbsp;</h2>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Vie, 06/12/2026 - 15:31",
+      "name": "PLAN ANUAL DE TRANSFERENCIAS DE COMPETENCIAS SECTORIALES A LOS GOBIERNOS REGIONALES Y LOCALES DEL AÑO 2020",
+      "mimetype": "text/csv",
+      "size": "5.01 KB",
+      "created": "Lun, 01/18/2021 - 16:27",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Vie, 06/12/2026 - 15:31"
+    }
+  ],
+  "tags": [
+    {
+      "id": "085df380-dea0-4740-9a5b-23cb67d57d10",
+      "vocabulary_id": "2",
+      "name": "politica"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

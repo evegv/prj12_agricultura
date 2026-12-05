@@ -1,0 +1,50 @@
+{
+  "id": "695ffcc1-c49a-46e5-bf1d-db47f880ca46",
+  "name": "midagri-13-registro-nacional-de-especialistas-en-levantamiento-de-suelos-ministerio-de",
+  "title": "MIDAGRI-13: Registro Nacional de Especialistas en Levantamiento de Suelos [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Registro Nacional de Especialistas en Levantamiento de Suelos - Agosto 2023</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-13-registro-nacional-de-especialistas-en-levantamiento-de-suelos-ministerio-de",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Lun, 06/15/2026 - 12:59",
+  "metadata_created": "Lun, 09/11/2023 - 15:04",
+  "metadata_modified": "Lun, 06/15/2026 - 12:59",
+  "creator_user_id": "99b76b85-7cc1-4fee-8642-3b44e2daf103",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "a2d90225-7804-46f9-8a2d-3244b8f6dcf9",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/RegEspLevSuelos-08_23.csv",
+      "description": "",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Vie, 06/12/2026 - 17:30",
+      "name": "Registro Nacional de Especialistas en Levantamiento de Suelos - Agosto 2023",
+      "mimetype": "text/csv",
+      "size": "11.03 KB",
+      "created": "Lun, 09/11/2023 - 15:06",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Vie, 06/12/2026 - 17:30"
+    }
+  ],
+  "tags": [
+    {
+      "id": "649a08cf-6d85-4cae-99ce-7bb56d37f434",
+      "vocabulary_id": "2",
+      "name": "PAIS"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

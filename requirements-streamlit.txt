@@ -1,0 +1,19 @@
+# SYMOS · cliente Streamlit del motor PRJ-12 (Python 3.12)
+#
+# Streamlit es un cliente adicional: no reemplaza la API FastAPI ni el motor de
+# machine learning. Se instala junto al resto de dependencias del proyecto.
+#
+# Instalación estándar:
+#   python -m pip install -r requirements-streamlit.txt
+#
+# Instalación en el workspace de este equipo (sin tocar las dependencias fijadas):
+#   python -m pip install streamlit --target .pylibs
+#
+# Versiones verificadas en este equipo:
+streamlit==1.67.0
+requests>=2.31
+
+# Streamlit arrastra sus propias dependencias (pyarrow, pydeck, protobuf,
+# altair, pandas, numpy, tornado, watchdog, jsonschema, etc.). Si alguna ya
+# existe en .pylibs con otra versión, pip no debe actualizarla a la fuerza:
+# use --no-deps para instalar solo el paquete que falte.

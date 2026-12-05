@@ -1,0 +1,110 @@
+{
+  "id": "a5e92663-3971-42aa-a446-aa6dfab12937",
+  "name": "midagri-03-reportes-de-insumos-y-servicios-agropecuarios-ministerio-de-desarrollo-agrario-y",
+  "title": "MIDAGRI-03. Reportes de Insumos y Servicios Agropecuarios [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Insumos y Servicios Agropecuarios [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-03-reportes-de-insumos-y-servicios-agropecuarios-ministerio-de-desarrollo-agrario-y",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mar, 05/26/2026 - 11:59",
+  "metadata_created": "Mar, 07/01/2025 - 18:31",
+  "metadata_modified": "Mar, 05/26/2026 - 11:59",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "1ac4a193-f6c7-42a1-92e4-15e2e1be9682",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/importacion.xlsx%20-%20C.90.csv",
+      "description": "<p>Importación de Insumos Agropecuarios 2015 - 2024 [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:02",
+      "name": "MIDAGRI-03.01: Importación de Insumos Agropecuarios 2015 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "10.68 KB",
+      "created": "Mar, 07/01/2025 - 18:32",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:02"
+    },
+    {
+      "id": "c1655653-dd2e-43f5-bd80-4e4ebb33de7a",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Produccion.xlsx%20-%20C.91_0.csv",
+      "description": "<p>Producción de Guano de la Isla&nbsp;2015 - 2026&nbsp;[Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:05",
+      "name": "MIDAGRI-03.02: Producción de Guano de la Isla 2015 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "1.01 KB",
+      "created": "Mar, 07/01/2025 - 18:45",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:05"
+    },
+    {
+      "id": "6aed476b-1405-4cfa-b031-fe52c0947338",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Valor%20de%20Jornal.xlsx%20-%20C.102_0.csv",
+      "description": "<p>Valor de Jornal Agricola por región 2018-2026&nbsp;(S/.) [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:07",
+      "name": "MIDAGRI-03.03: Valor de Jornal Agrícola por región 2018-2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "16.36 KB",
+      "created": "Mar, 07/01/2025 - 18:54",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:07"
+    },
+    {
+      "id": "600fdf93-3df9-48b0-9c46-7012a53c2e59",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Precio%20de%20Alquiler%20de%20Tractor.csv",
+      "description": "<p>Precio&nbsp;de Alquiler de Tractor Agricola por Región 2018 - 2026&nbsp;(S/.) [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:09",
+      "name": "MIDAGRI-03.04: Precio de Alquiler de Tractor Agrícola por Región 2018 - 2026 (S/.) [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "20.31 KB",
+      "created": "Mar, 07/01/2025 - 19:05",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:09"
+    },
+    {
+      "id": "cac4c2d1-4f52-4862-a67a-119f68058bf6",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/precioxyunta.csv",
+      "description": "<p>Precio de Alquiler de Yunta por Región 2018 - 2026&nbsp;(s/.) [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:12",
+      "name": "MIDAGRI-03.05: Precio de Alquiler de Yunta por Región 2018 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "9.82 KB",
+      "created": "Mar, 07/01/2025 - 19:11",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:12"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

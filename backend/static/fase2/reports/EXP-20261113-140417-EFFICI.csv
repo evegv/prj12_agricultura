@@ -1,0 +1,20 @@
+﻿Experimento;EXP-20261113-140417-EFFICI;EfficientNet-B0 · configuración de comparación
+Modelo;efficientnet_b0;Estado;completado
+Generado;2026-11-14 01:32 UTC
+
+Fold;Accuracy;Precision macro;Recall macro;F1 macro;F1 weighted;Balanced accuracy;ROC-AUC (OvR);PR-AUC;Sensibilidad;Especificidad
+Outer 1;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000
+Outer 2;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000
+Outer 3;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000;1.0000
+Outer 4;0.9565;0.9500;0.9750;0.9581;0.9582;0.9750;1.0000;1.0000;0.9750;0.9900
+Outer 5;0.9565;0.9500;0.9000;0.9048;0.9524;0.9000;1.0000;1.0000;0.9000;0.9900
+Media;0.9826;0.9800;0.9750;0.9726;0.9821;0.9750;1.0000;1.0000;0.9750;0.9960
+Desv. estándar;0.0238;0.0274;0.0433;0.0420;0.0246;0.0433;0.0000;0.0000;0.0433;0.0055
+
+Interpretaciones
+Rendimiento externo y estabilidad;El F1 macro externo medio fue 0.9726 con desviación estándar 0.0420 entre los 5 folds. El mejor fold fue el 1 (1.0000) y el peor el 5 (0.9048). La dispersión entre folds es moderada, lo que sugiere un comportamiento razonablemente estable en distintas particiones.
+Accuracy frente a F1 macro;La accuracy media (0.9826) y el F1 macro (0.9726) difieren en 0.0100. Ambas métricas coinciden, lo que indica clases razonablemente equilibradas en estos folds.
+Clase con menor rendimiento;La clase «Suelo desnudo» obtiene el F1 medio más bajo (0.9333 ± 0.1491). Si esa clase es relevante para el objetivo, conviene revisar su número de muestras y la separabilidad visual de sus ejemplos.
+Confusión más frecuente;El error más repetido es clasificar «Bosque» como «Cuerpos de agua» (1 de 2 errores). Esa confusión es el punto de partida para revisar etiquetas o ampliar ejemplos de ambas clases.
+Confianza de las predicciones;El 12.0 % de las predicciones externas tienen confianza inferior a 0,6 (confianza media 0.856). La mayoría de las predicciones son confiadas, aunque la confianza no garantiza que sean correctas.
+Comportamiento de la optimización;Se ejecutaron 5 trials en 5 folds. El mejor valor interno fue 0.9860 y el peor 0.9564 (amplitud 0.0296). La amplitud es pequeña: las configuraciones probadas producen resultados similares.

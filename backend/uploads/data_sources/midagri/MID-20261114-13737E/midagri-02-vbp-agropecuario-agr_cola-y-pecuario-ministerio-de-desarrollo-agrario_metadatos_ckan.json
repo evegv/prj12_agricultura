@@ -1,0 +1,50 @@
+{
+  "id": "e5739416-0e52-44bf-bec1-b86f6f8fad2f",
+  "name": "midagri-02-vbp-agropecuario-agrícola-y-pecuario-ministerio-de-desarrollo-agrario-y-riego",
+  "title": "MIDAGRI-02. VBP Agropecuario, Agrícola y Pecuario [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>VBP Agropecuario, Agrícola y Pecuario [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-02-vbp-agropecuario-agr%C3%ADcola-y-pecuario-ministerio-de-desarrollo-agrario-y-riego",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mar, 05/26/2026 - 11:57",
+  "metadata_created": "Mar, 07/01/2025 - 19:21",
+  "metadata_modified": "Mar, 05/26/2026 - 11:57",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "2c8dfea1-e32f-4550-bf76-765c3f477ece",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/bvp%20datos%20abiertos%202025-2026%20%282%29.csv",
+      "description": "<p>VBP Agropecuario, Agrícola y Pecuario 2020-2026&nbsp;(%) [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 05/26/2026 - 12:22",
+      "name": "MIDAGRI-02.01: VBP Agropecuario, Agrícola y Pecuario, 2020-2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "4.96 KB",
+      "created": "Mar, 07/01/2025 - 19:22",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 05/26/2026 - 12:22"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

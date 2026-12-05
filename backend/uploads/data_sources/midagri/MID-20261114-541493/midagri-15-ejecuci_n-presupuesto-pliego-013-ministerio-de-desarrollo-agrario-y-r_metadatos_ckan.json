@@ -1,0 +1,57 @@
+{
+  "id": "c033eb0f-fb04-4e4f-adb5-d5fc28830a81",
+  "name": "midagri-15-ejecución-presupuesto-pliego-013-ministerio-de-desarrollo-agrario-y-riego",
+  "title": "MIDAGRI-15: Ejecución Presupuesto Pliego 013 [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-15-ejecuci%C3%B3n-presupuesto-pliego-013-ministerio-de-desarrollo-agrario-y-riego",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Lun, 06/15/2026 - 12:49",
+  "metadata_created": "Vie, 01/15/2021 - 13:54",
+  "metadata_modified": "Lun, 06/15/2026 - 12:49",
+  "creator_user_id": "148cc19b-870c-414e-bdde-883667624170",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "d46caf45-64ac-4eba-9d4f-132089b20e74",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Ejecuci%C3%B3n%20Presupuesto%202020.xlsx",
+      "description": "",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Vie, 06/12/2026 - 15:30",
+      "name": "Ejecución Presupuesto 2020 Pliego 013",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "41.75 KB",
+      "created": "Vie, 01/15/2021 - 13:59",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Vie, 06/12/2026 - 15:30"
+    },
+    {
+      "id": "a111f507-fc25-46c7-91b0-7989fefa8037",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/EJECUCI%C3%93N%202019.xlsx",
+      "description": "",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Lun, 06/15/2026 - 12:47",
+      "name": "Ejecución Presupuesto 2019 Pliego 013",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "19.19 KB",
+      "created": "Vie, 01/15/2021 - 13:28",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 06/15/2026 - 12:47"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

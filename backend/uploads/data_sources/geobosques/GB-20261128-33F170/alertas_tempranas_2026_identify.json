@@ -1,0 +1,14 @@
+{
+  "consulta": {
+    "lat": -9.15,
+    "lon": -75.0
+  },
+  "resultados": [
+    {
+      "capa": "Alertas tempranas 2026",
+      "valores": {
+        "UniqueValue.Pixel Value": "NoData"
+      }
+    }
+  ]
+}

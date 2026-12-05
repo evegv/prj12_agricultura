@@ -1,0 +1,176 @@
+{
+  "registros": 75,
+  "columnas": [
+    "VARIABLES",
+    "AÑOS",
+    "mes",
+    "VBP_Agropecuario_%",
+    "VBP_Agricolacola_%",
+    "VBP_Pecuario_%"
+  ],
+  "muestra": [
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "enero",
+      "VBP_Agropecuario_%": "4.7",
+      "VBP_Agricolacola_%": "6.3",
+      "VBP_Pecuario_%": "2.6"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "febrero",
+      "VBP_Agropecuario_%": "6.0",
+      "VBP_Agricolacola_%": "8.6",
+      "VBP_Pecuario_%": "2.8"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "marzo",
+      "VBP_Agropecuario_%": "1.7",
+      "VBP_Agricolacola_%": "1.9",
+      "VBP_Pecuario_%": "1.3"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "abril",
+      "VBP_Agropecuario_%": "2.6",
+      "VBP_Agricolacola_%": "3.9",
+      "VBP_Pecuario_%": "-0.1"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "mayo",
+      "VBP_Agropecuario_%": "4.1",
+      "VBP_Agricolacola_%": "7.0",
+      "VBP_Pecuario_%": "-2.9"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "junio",
+      "VBP_Agropecuario_%": "-1.6",
+      "VBP_Agricolacola_%": "-0.9",
+      "VBP_Pecuario_%": "-3.2"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "julio",
+      "VBP_Agropecuario_%": "-5.1",
+      "VBP_Agricolacola_%": "-6.4",
+      "VBP_Pecuario_%": "-3.1"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "agosto",
+      "VBP_Agropecuario_%": "-2.8",
+      "VBP_Agricolacola_%": "-0.7",
+      "VBP_Pecuario_%": "-5.4"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "setiembre",
+      "VBP_Agropecuario_%": "3.0",
+      "VBP_Agricolacola_%": "8.6",
+      "VBP_Pecuario_%": "-3.5"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "octubre",
+      "VBP_Agropecuario_%": "2.2",
+      "VBP_Agricolacola_%": "6.4",
+      "VBP_Pecuario_%": "-3.2"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "noviembre",
+      "VBP_Agropecuario_%": "1.1",
+      "VBP_Agricolacola_%": "4.0",
+      "VBP_Pecuario_%": "-2.7"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2020",
+      "mes": "diciembre",
+      "VBP_Agropecuario_%": "-2.4",
+      "VBP_Agricolacola_%": "-2.3",
+      "VBP_Pecuario_%": "-2.7"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "enero",
+      "VBP_Agropecuario_%": "2.0",
+      "VBP_Agricolacola_%": "3.8",
+      "VBP_Pecuario_%": "-0.3"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "febrero",
+      "VBP_Agropecuario_%": "0.7",
+      "VBP_Agricolacola_%": "2.4",
+      "VBP_Pecuario_%": "-1.5"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "marzo",
+      "VBP_Agropecuario_%": "-0.3",
+      "VBP_Agricolacola_%": "-0.2",
+      "VBP_Pecuario_%": "-0.5"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "abril",
+      "VBP_Agropecuario_%": "-3.3",
+      "VBP_Agricolacola_%": "-5.0",
+      "VBP_Pecuario_%": "0.4"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "mayo",
+      "VBP_Agropecuario_%": "-4.4",
+      "VBP_Agricolacola_%": "-6.9",
+      "VBP_Pecuario_%": "2.4"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "junio",
+      "VBP_Agropecuario_%": "12.3",
+      "VBP_Agricolacola_%": "16.7",
+      "VBP_Pecuario_%": "2.7"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "julio",
+      "VBP_Agropecuario_%": "12.6",
+      "VBP_Agricolacola_%": "18.6",
+      "VBP_Pecuario_%": "3.5"
+    },
+    {
+      "VARIABLES": "Variacion Porcentual del VBP",
+      "AÑOS": "2021",
+      "mes": "agosto",
+      "VBP_Agropecuario_%": "8.1",
+      "VBP_Agricolacola_%": "11.2",
+      "VBP_Pecuario_%": "4.0"
+    }
+  ],
+  "hoja": null,
+  "formato": "csv",
+  "error_lectura": null
+}

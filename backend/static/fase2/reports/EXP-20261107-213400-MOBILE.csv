@@ -1,0 +1,20 @@
+﻿Experimento;EXP-20261107-213400-MOBILE;MobileNetV3-Large · configuración manual sin aumento agresivo
+Modelo;mobilenet_v3_large;Estado;completado
+Generado;2026-11-07 21:51 UTC
+
+Fold;Accuracy;Precision macro;Recall macro;F1 macro;F1 weighted;Balanced accuracy;ROC-AUC (OvR);PR-AUC;Sensibilidad;Especificidad
+Outer 1;0.5417;0.2140;0.4000;0.2774;0.3842;0.4000;0.8920;0.6908;0.4000;0.8743
+Outer 2;0.3478;0.3212;0.2700;0.2655;0.3548;0.2700;0.6914;0.4207;0.2700;0.8278
+Outer 3;0.5652;0.2667;0.4000;0.3000;0.4565;0.4000;0.8074;0.6040;0.4000;0.8889
+Outer 4;0.4783;0.4588;0.3650;0.3114;0.4388;0.3650;0.9038;0.7668;0.3650;0.8667
+Outer 5;0.5652;0.2369;0.4000;0.2889;0.4300;0.4000;0.5425;0.3246;0.4000;0.8844
+Media;0.4996;0.2995;0.3670;0.2886;0.4129;0.3670;0.7674;0.5614;0.3670;0.8684
+Desv. estándar;0.0920;0.0977;0.0563;0.0181;0.0420;0.0563;0.1517;0.1848;0.0563;0.0243
+
+Interpretaciones
+Rendimiento externo y estabilidad;El F1 macro externo medio fue 0.2886 con desviación estándar 0.0181 entre los 5 folds. El mejor fold fue el 4 (0.3114) y el peor el 2 (0.2655). La dispersión entre folds es moderada, lo que sugiere un comportamiento razonablemente estable en distintas particiones.
+Accuracy frente a F1 macro;La accuracy media (0.4996) y el F1 macro (0.2886) difieren en 0.2110. La accuracy es mayor porque las clases mayoritarias pesan más: conviene mirar el F1 macro y la balanced accuracy para evaluar el efecto del desbalance.
+Clase con menor rendimiento;La clase «Cuerpos de agua» obtiene el F1 medio más bajo (0.0000 ± 0.0000). Si esa clase es relevante para el objetivo, conviene revisar su número de muestras y la separabilidad visual de sus ejemplos.
+Confusión más frecuente;El error más repetido es clasificar «Deforestación» como «Agricultura» (19 de 58 errores). Esa confusión es el punto de partida para revisar etiquetas o ampliar ejemplos de ambas clases.
+Confianza de las predicciones;El 98.3 % de las predicciones externas tienen confianza inferior a 0,6 (confianza media 0.330). Una proporción alta de predicciones poco confiables indica que el modelo no separa bien algunas clases.
+Comportamiento de la optimización;"Se ejecutaron 5 trials en 5 folds. El mejor valor interno fue 0.5754 y el peor 0.2583 (amplitud 0.3171). Una amplitud grande indica que la elección de hiperparámetros afecta mucho al resultado; un rango estrecho sugiere que el modelo es poco sensible a ellos."

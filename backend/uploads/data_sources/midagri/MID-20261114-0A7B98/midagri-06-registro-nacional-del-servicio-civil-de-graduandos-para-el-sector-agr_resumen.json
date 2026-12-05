@@ -1,0 +1,197 @@
+{
+  "registros": 66,
+  "columnas": [
+    "COD",
+    "APE",
+    "NOM",
+    "UNIV_ORG",
+    "UR",
+    "F_INIC_SA",
+    "F_FIN_SA"
+  ],
+  "muestra": [
+    {
+      "COD": "20260001",
+      "APE": "REYNA GONZALES",
+      "NOM": "KATHERINE ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS",
+      "UR": "AGROMERCADO",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260002",
+      "APE": "GOICOCHEA GONZÁLES",
+      "NOM": "ALEXANDRA LUCIA ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS",
+      "UR": "AGRORURAL",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260003",
+      "APE": "ORTIZ ZAVALETA",
+      "NOM": "LESLI ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL TORIBIO RODRÍGUEZ DE MENDOZA DE AMAZONAS",
+      "UR": "INSTITUTO NACIONAL DE INNOVACIÓN AGRARIA (INIA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260004",
+      "APE": "OCHOA MUÑOZ",
+      "NOM": "GISELA ESTEFANI ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGP S.A.",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260005",
+      "APE": "SANCHEZ ESPINAL",
+      "NOM": "ROXANA ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGP S.A.",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260006",
+      "APE": "ROJAS RUIZ",
+      "NOM": "LUIS YONATAN ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AGROMERCADO",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260007",
+      "APE": "CUBAS CASTRO",
+      "NOM": "PEDRO MAICKTEL ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260008",
+      "APE": "BARDALES VASQUEZ",
+      "NOM": "EVER ALEXANDER ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260010",
+      "APE": "TERRONES TOCAS",
+      "NOM": "LESLY KENIA ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260011",
+      "APE": "GUEVARA GARCIA",
+      "NOM": "YECNER ELI ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260012",
+      "APE": "BRIONES MEDINA",
+      "NOM": "DILBERT JHONATAN ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260013",
+      "APE": "ABANTO SÁNCHEZ",
+      "NOM": "JHOHAN OMAR ",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260014",
+      "APE": "DELGADO DELGADO",
+      "NOM": "LUIS MANUEL",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE CAJAMARCA",
+      "UR": "AUTORIDAD NACIONAL DEL AGUA (ANA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260015",
+      "APE": "CRUZ CASTILLO",
+      "NOM": "YANNER JOLDER",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE JAÉN",
+      "UR": "INSTITUTO NACIONAL DE INNOVACIÓN AGRARIA (INIA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260016",
+      "APE": "PÉREZ GUEVARA",
+      "NOM": "EVELYN FIORELA",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE JAÉN",
+      "UR": "SERVICIO NACIONAL FORESTAL Y DE FAUNA SILVESTRE (SERFOR)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260017",
+      "APE": "QUISPE AYUQUE",
+      "NOM": "BRAYAN JAYRO",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGP S.A.",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260018",
+      "APE": "TAIPE CCENTE",
+      "NOM": "CARLOS YAMPIER",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGP S.A.",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260019",
+      "APE": "GASPAR QUINCHO",
+      "NOM": "BRAYAN",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGRORURAL",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260020",
+      "APE": "ARAUJO REYES",
+      "NOM": "KAREN",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL DE HUANCAVELICA",
+      "UR": "AGROMERCADO",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    },
+    {
+      "COD": "20260021",
+      "APE": "ALIAGA SARMIENTO",
+      "NOM": "ELIZABETH MILAGROS",
+      "UNIV_ORG": "UNIVERSIDAD NACIONAL AGRARIA LA MOLINA",
+      "UR": "SERVICIO NACIONAL DE SANIDAD AGRARIA (SENASA)",
+      "F_INIC_SA": "2026-03-16",
+      "F_FIN_SA": "2026-12-18"
+    }
+  ],
+  "hoja": null,
+  "formato": "csv",
+  "error_lectura": null
+}

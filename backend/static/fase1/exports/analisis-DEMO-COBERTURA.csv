@@ -1,0 +1,65 @@
+﻿Reporte;Tabla;Título;Valor;Frecuencia;Porcentaje
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Bosque;41;33.06
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Deforestación;28;22.58
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Agricultura;25;20.16
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Cuerpos de agua;15;12.1
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Suelo desnudo;9;7.26
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Infraestructura;4;3.23
+DEMO-COBERTURA;T1;Distribución de imágenes por categoría;Sin categoría;2;1.61
+DEMO-COBERTURA;T2;Distribución de imágenes por grupo;Grupo A · Ucayali;41;33.06
+DEMO-COBERTURA;T2;Distribución de imágenes por grupo;Grupo C · Mixto;30;24.19
+DEMO-COBERTURA;T2;Distribución de imágenes por grupo;Grupo B · San Martín;28;22.58
+DEMO-COBERTURA;T2;Distribución de imágenes por grupo;Grupo D · Piloto;15;12.1
+DEMO-COBERTURA;T2;Distribución de imágenes por grupo;Sin grupo;10;8.06
+DEMO-COBERTURA;T3;Distribución por fuente de procedencia;Generado sintéticamente para el MVP (semilla 20241102);124;100.0
+DEMO-COBERTURA;T4;Distribución por formato de archivo;JPEG;124;100.0
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2025-04;30;24.19
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2024-07;30;24.19
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2025-10;30;24.19
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2024-01;30;24.19
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);Sin fecha;2;1.61
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2025-02;1;0.81
+DEMO-COBERTURA;T5;Distribución por fecha de captura (mensual);2025-03;1;0.81
+DEMO-COBERTURA;T6;Distribución según estado de validación;valido;112;90.32
+DEMO-COBERTURA;T6;Distribución según estado de validación;observado;10;8.06
+DEMO-COBERTURA;T6;Distribución según estado de validación;invalido;2;1.61
+DEMO-COBERTURA;T7;Calidad y completitud de metadatos;Metadatos completos;114;91.94
+DEMO-COBERTURA;T7;Calidad y completitud de metadatos;Metadatos incompletos;10;8.06
+DEMO-COBERTURA;T7;Calidad y completitud de metadatos;Con coordenadas;122;98.39
+DEMO-COBERTURA;T7;Calidad y completitud de metadatos;Duplicadas;1;0.81
+DEMO-COBERTURA;T8;Tabla comparativa de grupos;Grupo A · Ucayali;41;33.06
+DEMO-COBERTURA;T8;Tabla comparativa de grupos;Grupo C · Mixto;30;24.19
+DEMO-COBERTURA;T8;Tabla comparativa de grupos;Grupo B · San Martín;28;22.58
+DEMO-COBERTURA;T8;Tabla comparativa de grupos;Grupo D · Piloto;15;12.1
+DEMO-COBERTURA;T8;Tabla comparativa de grupos;Sin grupo;10;8.06
+DEMO-COBERTURA;T9;Valores faltantes por campo;category;2;1.61
+DEMO-COBERTURA;T9;Valores faltantes por campo;group;10;8.06
+DEMO-COBERTURA;T9;Valores faltantes por campo;source;0;0.0
+DEMO-COBERTURA;T9;Valores faltantes por campo;label;0;0.0
+DEMO-COBERTURA;T9;Valores faltantes por campo;capture_date;2;1.61
+DEMO-COBERTURA;T9;Valores faltantes por campo;latitude;2;1.61
+DEMO-COBERTURA;T9;Valores faltantes por campo;territory;0;0.0
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Ancho (px);124;388.387
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Alto (px);124;388.194
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Peso del archivo (KB);124;59.352
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Resolución (megapíxeles);124;0.16
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Relación de aspecto;124;1.003
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Completitud de metadatos (%);124;97.715
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Brillo medio (0–255);124;98.393
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Contraste (desv. estándar de gris);124;16.027
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Entropía (bits);124;5.924
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Nitidez (varianza del laplaciano);124;2224.015
+DEMO-COBERTURA;T10;Estadísticas descriptivas de variables numéricas;Día del año de captura;122;148.516
+
+Descr.;Variable;n;Media;Mediana;Desv. estándar
+descriptiva;Ancho (px);124;388.387;384.0;98.215
+descriptiva;Alto (px);124;388.194;384.0;98.818
+descriptiva;Peso del archivo (KB);124;59.352;58.035;32.501
+descriptiva;Resolución (megapíxeles);124;0.16;0.147;0.075
+descriptiva;Relación de aspecto;124;1.003;1.0;0.03
+descriptiva;Completitud de metadatos (%);124;97.715;100.0;10.267
+descriptiva;Brillo medio (0–255);124;98.393;114.515;42.997
+descriptiva;Contraste (desv. estándar de gris);124;16.027;15.28;3.505
+descriptiva;Entropía (bits);124;5.924;5.952;0.797
+descriptiva;Nitidez (varianza del laplaciano);124;2224.015;1708.885;1498.468
+descriptiva;Día del año de captura;122;148.516;116.5;103.239

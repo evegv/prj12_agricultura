@@ -1,0 +1,17 @@
+﻿Respaldo SYMOS generado el 2026-10-31 15:56:17
+
+Contenido:
+  - dump.sql        Volcado lÃ³gico de PostgreSQL (esquema + datos)
+  - artefactos.zip  Modelo activo, mÃ©tricas, figuras, reportes y evidencias
+
+RestauraciÃ³n:
+  1) Crear la base vacÃ­a:
+     psql -U postgres -c "CREATE ROLE symos LOGIN PASSWORD 'symos' CREATEDB;"
+     psql -U postgres -c "CREATE DATABASE symos OWNER symos ENCODING 'UTF8';"
+  2) Restaurar el volcado:
+     $env:PGPASSWORD='symos'
+     psql -U symos -h 127.0.0.1 -d symos -f dump.sql
+  3) Descomprimir artefactos.zip sobre D:\P01\backend (respetando las carpetas).
+  4) Verificar:
+     python -m app.cli status
+     python -m app.cli verify-audit

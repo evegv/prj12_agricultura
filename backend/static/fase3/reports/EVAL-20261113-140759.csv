@@ -1,0 +1,40 @@
+﻿Evaluación;EVAL-20261113-140759;Evaluación de prueba de humo
+Dataset;DEMO-COBERTURA;1.0
+Generado;2026-11-13 14:08 UTC
+
+Modelo;Accuracy;Precisión macro;Recall macro;F1 macro (media);F1 macro (desv.);Balanced accuracy;ROC-AUC;PR-AUC;Inferencia (ms);Parámetros
+MobileNetV3-Large · validación anidada 5×3 (automática);0.547;0.4219;0.4246;0.3522;0.0922;0.4246;0.7736;0.4962;13.95;4232883
+MobileNetV3-Large · configuración manual sin aumento agresivo;0.3932;0.3737;0.3122;0.2221;0.0666;0.3122;0.8064;0.5635;11.9;4232883
+EfficientNet-B0 · configuración de comparación;0.9829;0.9765;0.9701;0.9726;0.042;0.9701;0.9999;0.9999;21.96;4056018
+
+Clase;Modelo;Precisión;Recall;F1;Soporte
+Agricultura;MobileNetV3-Large · validación anidada 5×3 (automática);0.3684;0.84;0.5122;25
+Bosque;MobileNetV3-Large · validación anidada 5×3 (automática);0.7826;0.878;0.8276;41
+Cuerpos de agua;MobileNetV3-Large · validación anidada 5×3 (automática);0.625;0.3333;0.4348;15
+Deforestación;MobileNetV3-Large · validación anidada 5×3 (automática);0.3333;0.0714;0.1176;28
+Suelo desnudo;MobileNetV3-Large · validación anidada 5×3 (automática);0.0;0.0;0.0;8
+Agricultura;MobileNetV3-Large · configuración manual sin aumento agresivo;0.2632;0.8;0.396;25
+Bosque;MobileNetV3-Large · configuración manual sin aumento agresivo;0.6053;0.561;0.5823;41
+Cuerpos de agua;MobileNetV3-Large · configuración manual sin aumento agresivo;1.0;0.2;0.3333;15
+Deforestación;MobileNetV3-Large · configuración manual sin aumento agresivo;0.0;0.0;0.0;28
+Suelo desnudo;MobileNetV3-Large · configuración manual sin aumento agresivo;0.0;0.0;0.0;8
+Agricultura;EfficientNet-B0 · configuración de comparación;1.0;1.0;1.0;25
+Bosque;EfficientNet-B0 · configuración de comparación;1.0;0.9756;0.9877;41
+Cuerpos de agua;EfficientNet-B0 · configuración de comparación;0.8824;1.0;0.9375;15
+Deforestación;EfficientNet-B0 · configuración de comparación;1.0;1.0;1.0;28
+Suelo desnudo;EfficientNet-B0 · configuración de comparación;1.0;0.875;0.9333;8
+
+Prueba;Métrica;Estadístico;p;p ajustado;Decisión;Interpretación
+Shapiro-Wilk;f1_macro;0.9803;0.9362;;no se rechaza la normalidad;W = 0.9803, p = 0.9362 con n = 5. No hay evidencia para rechazar la normalidad de las diferencias, pero con cinco observaciones la potencia de esta prueba es muy baja: no debe usarse como justificación única para elegir una prueba paramétrica.
+Shapiro-Wilk;f1_macro;0.8109;0.0991;;no se rechaza la normalidad;W = 0.8109, p = 0.0991 con n = 5. No hay evidencia para rechazar la normalidad de las diferencias, pero con cinco observaciones la potencia de esta prueba es muy baja: no debe usarse como justificación única para elegir una prueba paramétrica.
+Shapiro-Wilk;f1_macro;0.8051;0.0892;;no se rechaza la normalidad;W = 0.8051, p = 0.0892 con n = 5. No hay evidencia para rechazar la normalidad de las diferencias, pero con cinco observaciones la potencia de esta prueba es muy baja: no debe usarse como justificación única para elegir una prueba paramétrica.
+Friedman;f1_macro;8.4;0.015;;se rechaza H0;"χ² = 8.4000, gl = 2, p = 0.0150 (n = 5 folds, k = 3 modelos). Hay evidencia de diferencias globales entre modelos; es necesario el análisis post hoc para identificar qué pares difieren. Advertencia: los conjuntos de entrenamiento de la validación anidada se superponen, por lo que los folds no son observaciones independientes y la inferencia convencional es solo orientativa."
+Wilcoxon;f1_macro;1.0;0.125;0.1875;no se rechaza H0;"W = 1.0000, p = 0.1250 con n = 5 pares; diferencia mediana +0.1482. El p mínimo alcanzable con este número de pares es 0.0625: aun con separación perfecta no se puede rechazar H0 a α = 0,05. La prueba supone pares independientes, supuesto que la validación anidada no cumple estrictamente."
+Wilcoxon;f1_macro;0.0;0.0625;0.1875;no se rechaza H0;"W = 0.0000, p = 0.0625 con n = 5 pares; diferencia mediana -0.5947. El p mínimo alcanzable con este número de pares es 0.0625: aun con separación perfecta no se puede rechazar H0 a α = 0,05. La prueba supone pares independientes, supuesto que la validación anidada no cumple estrictamente."
+Wilcoxon;f1_macro;0.0;0.0625;0.1875;no se rechaza H0;"W = 0.0000, p = 0.0625 con n = 5 pares; diferencia mediana -0.7414. El p mínimo alcanzable con este número de pares es 0.0625: aun con separación perfecta no se puede rechazar H0 a α = 0,05. La prueba supone pares independientes, supuesto que la validación anidada no cumple estrictamente."
+McNemar;accuracy;9.0312;0.002654;;se rechaza H0;"Discordancias: 25 solo A, 7 solo B, sobre 117 predicciones emparejadas (chi-cuadrado con corrección de continuidad); p = 0.0027. Hay evidencia de que los clasificadores difieren en su tasa de acierto."
+McNemar;accuracy;47.1698;0.0;;se rechaza H0;"Discordancias: 1 solo A, 52 solo B, sobre 117 predicciones emparejadas (chi-cuadrado con corrección de continuidad); p = 0.0000. Hay evidencia de que los clasificadores difieren en su tasa de acierto."
+McNemar;accuracy;67.0145;0.0;;se rechaza H0;"Discordancias: 0 solo A, 69 solo B, sobre 117 predicciones emparejadas (chi-cuadrado con corrección de continuidad); p = 0.0000. Hay evidencia de que los clasificadores difieren en su tasa de acierto."
+Nemenyi;f1_macro;0.6;0.6094;;sin diferencia significativa;EXP-20261113-134916-MOBILE frente a EXP-20261113-135444-MOBILE: diferencia de rangos 0.6 frente a la crítica 1.4823.
+Nemenyi;f1_macro;1.2;0.1394;;sin diferencia significativa;EXP-20261113-134916-MOBILE frente a EXP-20261113-140417-EFFICI: diferencia de rangos 1.2 frente a la crítica 1.4823.
+Nemenyi;f1_macro;1.8;0.0123;;diferencia significativa;EXP-20261113-135444-MOBILE frente a EXP-20261113-140417-EFFICI: diferencia de rangos 1.8 frente a la crítica 1.4823.

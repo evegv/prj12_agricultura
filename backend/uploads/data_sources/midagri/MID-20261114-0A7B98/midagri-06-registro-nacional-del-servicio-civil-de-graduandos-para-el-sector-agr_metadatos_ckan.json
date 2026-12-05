@@ -1,0 +1,124 @@
+{
+  "id": "e7e9e922-6a5e-459a-9ace-69396e495799",
+  "name": "midagri-06-registro-nacional-del-servicio-civil-de-graduandos-para-el-sector-agrario-secigra",
+  "title": "MIDAGRI-06: Registro Nacional del Servicio Civil de Graduandos para el Sector Agrario -Secigra Agrario 2026 [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "notes": "<p><em>El&nbsp;Registro&nbsp;Nacional del Servicio Civil de Graduandos para el Sector Agrario (Secigra&nbsp;Agrario), implementado por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI), permite registrar y sistematizar la información relacionada con la participación de universidades, unidades receptoras y secigristas en el marco del programa&nbsp;Secigra&nbsp;Agrario.</em><br />\n<br />\n<em>En cumplimiento de lo dispuesto en el numeral 64.4. del artículo 64 del Reglamento de la Ley Nº 31410, aprobado mediante Decreto Supremo Nº 016-2025-MIDAGRI, el MIDAGRI pone a disposición la información del&nbsp;registro&nbsp;en formatos de datos abiertos, la cual se incorpora de manera progresiva conforme al proceso de implementación del programa&nbsp;</em>y a<em>&nbsp;la disponibilidad de la información correspondiente.</em></p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-06-registro-nacional-del-servicio-civil-de-graduandos-para-el-sector-agrario-secigra",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mié, 06/03/2026 - 20:23",
+  "metadata_created": "Vie, 03/13/2026 - 18:52",
+  "metadata_modified": "Mié, 06/03/2026 - 20:23",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "cc37ad34-af08-4e06-bdab-e1e57192d81f",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_UNIV_SEG_AGR_2026%20%283%29.csv",
+      "description": "<p>REGISTRO NACIONAL DE UNIVERSIDADES SECIGRA AGRARIO 2026</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 20:24",
+      "name": "MIDAGRI-06.1.1: Registro Nacional del SECIGRA AGRARIO 2026 - Universidades [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "2.12 KB",
+      "created": "Vie, 03/13/2026 - 19:03",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 20:24"
+    },
+    {
+      "id": "2cd52cc6-6fa5-4231-99c4-f0b290fc0b67",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_UNIV_SEG_AGR_2026_DD.xlsx",
+      "description": "",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:08",
+      "name": "MIDAGRI-06.01.02. Registro Nacional del SECIGRA AGRARIO 2026 - Universidades - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "9.68 KB",
+      "created": "Vie, 03/13/2026 - 19:08",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:08"
+    },
+    {
+      "id": "b05b69b3-7494-4328-b707-f3b64e0664e4",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_UR_SEG_AGR_2026%20%283%29.csv",
+      "description": "<p>Registro Nacional de Unidades Receptoras - SECIGRA AGRARIO 2026 [MINISTERIO DE DESARROLLO AGRARIO Y RIEGO - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:09",
+      "name": "MIDAGRI-06.02.01: Registro Nacional del SECIGRA AGRARIO 2026 - Unidades Receptoras [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "5.05 KB",
+      "created": "Vie, 03/13/2026 - 19:15",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:09"
+    },
+    {
+      "id": "556d7d39-a39c-4dfa-b223-be30efda07d4",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_UR_SEG_AGR_2026_DD.xlsx",
+      "description": "<p>Registro Nacional de Unidades Recepctoras&nbsp;- Diccionario de Datos - SECIGRA AGRARIO 2026 [MINISTERIO DE DESARROLLO AGRARIO Y RIEGO - MIDAGRI]</p>\n",
+      "format": ".xlsx",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:10",
+      "name": "MIDAGRI-06.02.02: Registro Nacional del SECIGRA AGRARIO 2026 - Unidades Receptoras - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "9.38 KB",
+      "created": "Vie, 03/13/2026 - 19:18",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:10"
+    },
+    {
+      "id": "49f74578-369f-4c89-b1b9-25c2580ec5c5",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_SEG_AGR_2026_SECIGRISTAS_DD.xlsx",
+      "description": "<p><strong>REGISTRO NACIONAL DEL SECIGRA AGRARIO 2026 - SECIGRISTAS</strong></p>\n\n<p>El&nbsp;Registro&nbsp;Nacional del Servicio Civil de Graduandos para el Sector Agrario (Secigra&nbsp;Agrario), implementado por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI), permite registrar y sistematizar la información relacionada con la participación de universidades, unidades receptoras y secigristas en el marco del programa&nbsp;Secigra&nbsp;Agrario.<br />\n<br />\nEn cumplimiento de lo dispuesto en el numeral 64.4. del artículo 64 del Reglamento de la Ley Nº 31410, aprobado mediante Decreto Supremo Nº 016-2025-MIDAGRI, el MIDAGRI pone a disposición la información del&nbsp;registro&nbsp;en formatos de datos abiertos, la cual se incorpora de manera progresiva conforme al proceso de implementación del programa&nbsp;y a&nbsp;la disponibilidad de la información correspondiente.</p>\n\n<p>El presente archivo contiene los datos de los sesenta y seis (66) secigristas asignados a una unidad receptora por asignación regular y que iniciaron su participación en el Programa del SECIGRA Agrario 2026 el 16 de marzo de 2026.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>DATOS DE CONTACTO</strong></p>\n\n<p>Correo electrónico:&nbsp; <a href=\"mailto:dipna-ufsecigra@midagri.gob.pe\">dipna-ufsecigra@midagri.gob.pe</a></p>\n\n<p>Persona de contacto: Jenny Lizet Guzmán Torres</p>\n",
+      "format": ".xlsx",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:07",
+      "name": "MIDAGRI-06.03.02: Registro Nacional del SECIGRA AGRARIO 2026 - SECIGRISTAS - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "9.2 KB",
+      "created": "Lun, 04/20/2026 - 15:10",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:07"
+    },
+    {
+      "id": "40ce6b36-5b7d-4cc4-9817-48fb5177ebe2",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/REG_NAC_SEG_AGR_2026_SECIGRISTAS.csv",
+      "description": "<p align=\"center\"><strong>REGISTRO NACIONAL DEL SECIGRA AGRARIO 2026 - SECIGRISTAS</strong></p>\n\n<p>El&nbsp;Registro&nbsp;Nacional del Servicio Civil de Graduandos para el Sector Agrario (Secigra&nbsp;Agrario), implementado por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI), permite registrar y sistematizar la información relacionada con la participación de universidades, unidades receptoras y secigristas en el marco del programa&nbsp;Secigra&nbsp;Agrario.<br />\n<br />\nEn cumplimiento de lo dispuesto en el numeral 64.4. del artículo 64 del Reglamento de la Ley Nº 31410, aprobado mediante Decreto Supremo Nº 016-2025-MIDAGRI, el MIDAGRI pone a disposición la información del&nbsp;registro&nbsp;en formatos de datos abiertos, la cual se incorpora de manera progresiva conforme al proceso de implementación del programa&nbsp;y a&nbsp;la disponibilidad de la información correspondiente.</p>\n\n<p>El presente archivo contiene los datos de los sesenta y seis (66) secigristas asignados a una unidad receptora por asignación regular y que iniciaron su participación en el Programa del SECIGRA Agrario 2026 el 16 de marzo de 2026.</p>\n\n<p>&nbsp;</p>\n\n<p><strong>DATOS DE CONTACTO</strong></p>\n\n<p>Correo electrónico:&nbsp; <a href=\"mailto:dipna-ufsecigra@midagri.gob.pe\">dipna-ufsecigra@midagri.gob.pe</a></p>\n\n<p>Persona de contacto: Jenny Lizet Guzmán Torres</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:12",
+      "name": "MIDAGRI-06.03.01: Registro Nacional del SECIGRA AGRARIO 2026 - SECIGRISTAS [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "8.69 KB",
+      "created": "Lun, 04/20/2026 - 15:06",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:12"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

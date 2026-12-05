@@ -1,0 +1,197 @@
+{
+  "registros": 12552,
+  "columnas": [
+    "region",
+    "anio",
+    "actividad",
+    "producto",
+    "indicador",
+    "mes",
+    "valor"
+  ],
+  "muestra": [
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "ENE",
+      "valor": "7.22298"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "FEB",
+      "valor": "12.991280000000001"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "MAR",
+      "valor": "19.3158"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "ABR",
+      "valor": "21.363490000000002"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "MAY",
+      "valor": "9.917720000000005"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "JUN",
+      "valor": "13.056510000000001"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "JUL",
+      "valor": "7.2296239999999985"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "AGO",
+      "valor": "7.51488"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "SEP",
+      "valor": "5.477519999999999"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "OCT",
+      "valor": "8.091999999999999"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "NOV",
+      "valor": "8.2"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite de oliva",
+      "indicador": "PRODUCCIÓN",
+      "mes": "DIC",
+      "valor": "21.812"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "ENE",
+      "valor": "835.5"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "FEB",
+      "valor": "650.0"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "MAR",
+      "valor": "700.0"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "ABR",
+      "valor": "463.5"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "MAY",
+      "valor": "500.0"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "JUN",
+      "valor": "650.0"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "JUL",
+      "valor": "820.0"
+    },
+    {
+      "region": "ICA",
+      "anio": "2010",
+      "actividad": "PROCESAMIENTO DE ACEITES Y GRASAS",
+      "producto": "Aceite vegetal",
+      "indicador": "PRODUCCIÓN",
+      "mes": "AGO",
+      "valor": "960.0"
+    }
+  ],
+  "hoja": null,
+  "formato": "csv",
+  "error_lectura": null
+}

@@ -1,0 +1,51 @@
+﻿Reporte;Tabla;Título;Valor;Frecuencia;Porcentaje
+F1-SMOKE-106936;T1;Distribución de imágenes por categoría;Bosque;1;33.33
+F1-SMOKE-106936;T1;Distribución de imágenes por categoría;Sin categoría;1;33.33
+F1-SMOKE-106936;T1;Distribución de imágenes por categoría;Agua;1;33.33
+F1-SMOKE-106936;T2;Distribución de imágenes por grupo;Grupo A;1;33.33
+F1-SMOKE-106936;T2;Distribución de imágenes por grupo;Sin grupo;1;33.33
+F1-SMOKE-106936;T2;Distribución de imágenes por grupo;Grupo B;1;33.33
+F1-SMOKE-106936;T3;Distribución por fuente de procedencia;CSV de prueba;2;66.67
+F1-SMOKE-106936;T3;Distribución por fuente de procedencia;Generado por tests/smoke_fase1.py;1;33.33
+F1-SMOKE-106936;T4;Distribución por formato de archivo;PNG;3;100.0
+F1-SMOKE-106936;T5;Distribución por fecha de captura (mensual);2025-03;2;66.67
+F1-SMOKE-106936;T5;Distribución por fecha de captura (mensual);Sin fecha;1;33.33
+F1-SMOKE-106936;T6;Distribución según estado de validación;observado;3;100.0
+F1-SMOKE-106936;T7;Calidad y completitud de metadatos;Metadatos completos;2;66.67
+F1-SMOKE-106936;T7;Calidad y completitud de metadatos;Metadatos incompletos;1;33.33
+F1-SMOKE-106936;T7;Calidad y completitud de metadatos;Con coordenadas;2;66.67
+F1-SMOKE-106936;T7;Calidad y completitud de metadatos;Duplicadas;1;33.33
+F1-SMOKE-106936;T8;Tabla comparativa de grupos;Grupo A;1;33.33
+F1-SMOKE-106936;T8;Tabla comparativa de grupos;Grupo B;1;33.33
+F1-SMOKE-106936;T8;Tabla comparativa de grupos;Sin grupo;1;33.33
+F1-SMOKE-106936;T9;Valores faltantes por campo;category;1;33.33
+F1-SMOKE-106936;T9;Valores faltantes por campo;group;1;33.33
+F1-SMOKE-106936;T9;Valores faltantes por campo;source;0;0.0
+F1-SMOKE-106936;T9;Valores faltantes por campo;label;0;0.0
+F1-SMOKE-106936;T9;Valores faltantes por campo;capture_date;1;33.33
+F1-SMOKE-106936;T9;Valores faltantes por campo;latitude;1;33.33
+F1-SMOKE-106936;T9;Valores faltantes por campo;territory;0;0.0
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Ancho (px);3;240.0
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Alto (px);3;180.0
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Peso del archivo (KB);3;0.91
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Resolución (megapíxeles);3;0.043
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Relación de aspecto;3;1.333
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Completitud de metadatos (%);3;72.223
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Brillo medio (0–255);3;82.71
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Contraste (desv. estándar de gris);3;8.84
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Entropía (bits);3;4.949
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Nitidez (varianza del laplaciano);3;61.803
+F1-SMOKE-106936;T10;Estadísticas descriptivas de variables numéricas;Día del año de captura;2;60.5
+
+Descr.;Variable;n;Media;Mediana;Desv. estándar
+descriptiva;Ancho (px);3;240.0;240.0;0.0
+descriptiva;Alto (px);3;180.0;180.0;0.0
+descriptiva;Peso del archivo (KB);3;0.91;0.91;0.0
+descriptiva;Resolución (megapíxeles);3;0.043;0.043;0.0
+descriptiva;Relación de aspecto;3;1.333;1.333;0.0
+descriptiva;Completitud de metadatos (%);3;72.223;100.0;48.111
+descriptiva;Brillo medio (0–255);3;82.71;83.7;1.715
+descriptiva;Contraste (desv. estándar de gris);3;8.84;8.77;0.121
+descriptiva;Entropía (bits);3;4.949;4.928;0.036
+descriptiva;Nitidez (varianza del laplaciano);3;61.803;60.77;1.79
+descriptiva;Día del año de captura;2;60.5;60.5;0.707

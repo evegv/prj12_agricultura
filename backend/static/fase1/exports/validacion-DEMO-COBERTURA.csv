@@ -1,0 +1,26 @@
+﻿Dataset;DEMO-COBERTURA;Cobertura y uso del suelo — conjunto de demostración
+Generado el;2026-11-07T20:36:17.779543+00:00
+Registros evaluados;124
+Válidos;112
+Observados;10
+Inválidos;2
+
+Problema;Registros;Recomendación
+Campos obligatorios incompletos;10;Complete categoría, grupo, fecha de captura, fuente, etiqueta y descripción.
+Peso de archivo muy bajo;2;Compruebe si la imagen se generó con compresión excesiva.
+Contraste potencialmente insuficiente;2;Revise la imagen: puede requerir mejora de contraste antes del análisis.
+Imagen casi uniforme (posible anomalía visual);2;Verifique que la escena no esté cubierta, vacía o dañada.
+Nitidez baja (posible desenfoque);2;Considere reemplazar la imagen por una captura más nítida.
+Categoría con muestras insuficientes;2;Incorpore más muestras de la categoría antes de usarla en entrenamiento.
+Contenido duplicado;1;Conserve una sola copia por contenido y unifique los metadatos de las copias.
+Huella SHA-256 distinta de la registrada;1;Verifique la integridad del archivo: puede haber sido modificado después de la importación.
+Dimensiones por debajo del mínimo;1;Sustituya la imagen por una versión de mayor resolución.
+Archivo físico ausente;1;Restituya el archivo desde el dataset original o elimine el registro.
+Grupo sin imágenes;1;Asigne imágenes al grupo o elimínelo del catálogo.
+
+Grupo;Imágenes;Participación (%);Estado
+Grupo A · Ucayali;41;33.06;valido
+Grupo B · San Martín;28;22.58;valido
+Grupo C · Mixto;30;24.19;valido
+Grupo D · Piloto;15;12.1;valido
+Grupo E · Reservado;0;0.0;invalido

@@ -1,0 +1,52 @@
+{
+  "layers": [
+    {
+      "layerId": 0,
+      "layerName": "Última semana",
+      "layerType": "Feature Layer",
+      "minScale": 0,
+      "maxScale": 0,
+      "legend": [
+        {
+          "label": "",
+          "url": "56d427e97675cd914e79a8ba6316c4d9",
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAi0lEQVQ4jWNhoDJgGTWQYsAybAwsh9JHGRgYjlBqYHkLQ1oDiLGf4dzvvQxnWhkYGDrJNdDGmcGkupohngPEAdGtDAsbahhmMeAylIWAgdaODEashD1BQaSAvA0NS7IM7AR5bz/DuWqYS6FheIQSF3buZThzdC/DGWsYnxpePkIouQy/nEI0GPwGAgA5wyElwrgUvwAAAABJRU5ErkJggg==",
+          "contentType": "image/png",
+          "groupId": "0",
+          "height": 20,
+          "width": 20
+        }
+      ],
+      "legendGroups": [
+        {
+          "id": "0",
+          "heading": ""
+        }
+      ]
+    },
+    {
+      "layerId": 1,
+      "layerName": "Acumulado",
+      "layerType": "Feature Layer",
+      "minScale": 0,
+      "maxScale": 0,
+      "legend": [
+        {
+          "label": "",
+          "url": "34ebd77715d1f4b396a77c1e265178f9",
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAiElEQVQ4jWNhoDJgGTWQYsAybAwsh9JHGRgYjlBqYDmDaUsDmPVs/2+Gp3tbGRgYOsk10IZB2rmawbCaA8wD0edbGxhO1zDgMpSFgIHWDFKOrIS8QFmkgLwNCUuyDOwEe+/Z/mq4SyFheIQSF3YyPN17lOHpXms4nwpePkIouQy/nEI0GPwGAgDv0CGLjh8NtgAAAABJRU5ErkJggg==",
+          "contentType": "image/png",
+          "groupId": "0",
+          "height": 20,
+          "width": 20
+        }
+      ],
+      "legendGroups": [
+        {
+          "id": "0",
+          "heading": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "study": {
+    "id": 3,
+    "code": "OPT-20261113-140349",
+    "name": "Estudio de prueba de humo",
+    "description": "Validación del flujo completo",
+    "objective_code": "sklearn_proxy",
+    "model_code": "efficientnet_b0",
+    "dataset_id": 2,
+    "experiment_id": null,
+    "metric": "f1_macro",
+    "direction": "maximize",
+    "max_trials": 6,
+    "timeout_s": null,
+    "seed": 7,
+    "sampler": "tpe",
+    "sampler_params": {
+      "n_startup_trials": 2
+    },
+    "pruner": "median",
+    "pruner_params": {
+      "n_warmup_steps": 1,
+      "n_startup_trials": 1
+    },
+    "validation": {
+      "note": "Fold 1 reservado",
+      "protocol": "holdout_fold"
+    },
+    "status": "completado",
+    "best_value": 0.2973856209150327,
+    "best_trial": 1,
+    "trials_planned": 6,
+    "elapsed_s": 4.55
+  },
+  "search_space": [
+    {
+      "name": "n_estimators",
+      "param_type": "int",
+      "low": 20.0,
+      "high": 120.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "max_depth",
+      "param_type": "int",
+      "low": 2.0,
+      "high": 12.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "min_samples_leaf",
+      "param_type": "int",
+      "low": 1.0,
+      "high": 6.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "max_features",
+      "param_type": "categorical",
+      "low": null,
+      "high": null,
+      "step": null,
+      "choices": [
+        "sqrt",
+        "log2"
+      ],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    }
+  ],
+  "statistics": {
+    "trials": 6,
+    "complete": 6,
+    "pruned": 0,
+    "failed": 0,
+    "running": 0,
+    "waiting": 0,
+    "best_value": 0.2973856209150327,
+    "worst_value": 0.2751633986928104,
+    "mean": 0.2863,
+    "median": 0.2863,
+    "std": 0.0122,
+    "mean_duration_s": 0.65,
+    "total_duration_s": 3.92,
+    "best_trial": 1,
+    "best_params": {
+      "n_estimators": 74,
+      "max_depth": 7,
+      "min_samples_leaf": 1,
+      "max_features": "log2"
+    },
+    "direction": "maximize",
+    "note": "Las estadísticas describen únicamente los trials COMPLETE. Los trials PRUNED se detuvieron por estrategia y no son fallos; los FAIL sí requieren revisión."
+  },
+  "trials": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.2751633986928104,
+      "params": {
+        "n_estimators": 27,
+        "max_depth": 10,
+        "min_samples_leaf": 3,
+        "max_features": "log2"
+      },
+      "duration_s": 0.46,
+      "started_at": "2026-11-13T09:03:50.013741",
+      "finished_at": "2026-11-13T09:03:50.475990",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22071093174447903
+      }
+    },
+    {
+      "number": 1,
+      "state": "COMPLETE",
+      "value": 0.2973856209150327,
+      "params": {
+        "n_estimators": 74,
+        "max_depth": 7,
+        "min_samples_leaf": 1,
+        "max_features": "log2"
+      },
+      "duration_s": 0.63,
+      "started_at": "2026-11-13T09:03:50.538918",
+      "finished_at": "2026-11-13T09:03:51.173546",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22277420872097076
+      }
+    },
+    {
+      "number": 2,
+      "state": "COMPLETE",
+      "value": 0.2973856209150327,
+      "params": {
+        "n_estimators": 80,
+        "max_depth": 3,
+        "min_samples_leaf": 1,
+        "max_features": "log2"
+      },
+      "duration_s": 0.71,
+      "started_at": "2026-11-13T09:03:51.209888",
+      "finished_at": "2026-11-13T09:03:51.921661",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22277420872097076
+      }
+    },
+    {
+      "number": 3,
+      "state": "COMPLETE",
+      "value": 0.2751633986928104,
+      "params": {
+        "n_estimators": 102,
+        "max_depth": 6,
+        "min_samples_leaf": 6,
+        "max_features": "log2"
+      },
+      "duration_s": 0.94,
+      "started_at": "2026-11-13T09:03:51.960635",
+      "finished_at": "2026-11-13T09:03:52.897243",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22071093174447903
+      }
+    },
+    {
+      "number": 4,
+      "state": "COMPLETE",
+      "value": 0.2751633986928104,
+      "params": {
+        "n_estimators": 20,
+        "max_depth": 3,
+        "min_samples_leaf": 6,
+        "max_features": "sqrt"
+      },
+      "duration_s": 0.47,
+      "started_at": "2026-11-13T09:03:52.950336",
+      "finished_at": "2026-11-13T09:03:53.420903",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22071093174447903
+      }
+    },
+    {
+      "number": 5,
+      "state": "COMPLETE",
+      "value": 0.2973856209150327,
+      "params": {
+        "n_estimators": 62,
+        "max_depth": 11,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "duration_s": 0.71,
+      "started_at": "2026-11-13T09:03:53.459487",
+      "finished_at": "2026-11-13T09:03:54.167275",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22277420872097076
+      }
+    }
+  ],
+  "importance": {
+    "available": true,
+    "items": [
+      {
+        "param": "n_estimators",
+        "importance": 0.9029
+      },
+      {
+        "param": "min_samples_leaf",
+        "importance": 0.0915
+      },
+      {
+        "param": "max_depth",
+        "importance": 0.0051
+      },
+      {
+        "param": "max_features",
+        "importance": 0.0005
+      }
+    ],
+    "method": "Mean Decrease Impurity (Optuna)",
+    "note": "La importancia mide cuánto contribuye cada hiperparámetro a la variación del objetivo según el evaluador de Optuna. No es una relación causal ni un efecto aislado: los hiperparámetros pueden estar correlacionados entre sí."
+  },
+  "best_configurations": {
+    "available": true,
+    "rows": [
+      {
+        "rank": 1,
+        "trial": 1,
+        "value": 0.297386,
+        "params": {
+          "n_estimators": 74,
+          "max_depth": 7,
+          "min_samples_leaf": 1,
+          "max_features": "log2"
+        },
+        "duration": 0.63,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 2,
+        "trial": 2,
+        "value": 0.297386,
+        "params": {
+          "n_estimators": 80,
+          "max_depth": 3,
+          "min_samples_leaf": 1,
+          "max_features": "log2"
+        },
+        "duration": 0.71,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 3,
+        "trial": 5,
+        "value": 0.297386,
+        "params": {
+          "n_estimators": 62,
+          "max_depth": 11,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "duration": 0.71,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 4,
+        "trial": 0,
+        "value": 0.275163,
+        "params": {
+          "n_estimators": 27,
+          "max_depth": 10,
+          "min_samples_leaf": 3,
+          "max_features": "log2"
+        },
+        "duration": 0.46,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 5,
+        "trial": 3,
+        "value": 0.275163,
+        "params": {
+          "n_estimators": 102,
+          "max_depth": 6,
+          "min_samples_leaf": 6,
+          "max_features": "log2"
+        },
+        "duration": 0.94,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 6,
+        "trial": 4,
+        "value": 0.275163,
+        "params": {
+          "n_estimators": 20,
+          "max_depth": 3,
+          "min_samples_leaf": 6,
+          "max_features": "sqrt"
+        },
+        "duration": 0.47,
+        "state": "COMPLETE"
+      }
+    ],
+    "note": "El ranking se ordena por el valor objetivo en la dirección del estudio."
+  },
+  "exported_at": "2026-11-13T09:03:59.393797",
+  "limitations": [
+    "La reproducibilidad no es absoluta: influyen el hardware, el paralelismo y las fuentes de aleatoriedad.",
+    "La importancia de hiperparámetros no demuestra causalidad.",
+    "Un trial PRUNED no es un fallo: fue detenido por la estrategia de pruning."
+  ]
+}

@@ -1,0 +1,20 @@
+﻿Experimento;EXP-20261113-135444-MOBILE;MobileNetV3-Large · configuración manual sin aumento agresivo
+Modelo;mobilenet_v3_large;Estado;completado
+Generado;2026-11-13 14:02 UTC
+
+Fold;Accuracy;Precision macro;Recall macro;F1 macro;F1 weighted;Balanced accuracy;ROC-AUC (OvR);PR-AUC;Sensibilidad;Especificidad
+Outer 1;0.5833;0.2406;0.4000;0.2911;0.4532;0.4000;0.9468;0.7999;0.4000;0.8891
+Outer 2;0.3750;0.2632;0.3500;0.2889;0.2731;0.3500;0.7304;0.5555;0.3500;0.8164
+Outer 3;0.3043;0.2476;0.2500;0.1569;0.2227;0.2500;0.7613;0.6949;0.2500;0.8222
+Outer 4;0.3913;0.2526;0.3000;0.2167;0.3225;0.3000;0.9208;0.7550;0.3000;0.8444
+Outer 5;0.3043;0.2476;0.2500;0.1569;0.2227;0.2500;0.8841;0.6950;0.2500;0.8222
+Media;0.3916;0.2503;0.3100;0.2221;0.2988;0.3100;0.8487;0.7001;0.3100;0.8389
+Desv. estándar;0.1143;0.0084;0.0652;0.0666;0.0957;0.0652;0.0971;0.0921;0.0652;0.0301
+
+Interpretaciones
+Rendimiento externo y estabilidad;El F1 macro externo medio fue 0.2221 con desviación estándar 0.0666 entre los 5 folds. El mejor fold fue el 1 (0.2911) y el peor el 3 (0.1569). La dispersión entre folds es moderada, lo que sugiere un comportamiento razonablemente estable en distintas particiones.
+Accuracy frente a F1 macro;La accuracy media (0.3916) y el F1 macro (0.2221) difieren en 0.1695. La accuracy es mayor porque las clases mayoritarias pesan más: conviene mirar el F1 macro y la balanced accuracy para evaluar el efecto del desbalance.
+Clase con menor rendimiento;La clase «Deforestación» obtiene el F1 medio más bajo (0.0000 ± 0.0000). Si esa clase es relevante para el objetivo, conviene revisar su número de muestras y la separabilidad visual de sus ejemplos.
+Confusión más frecuente;El error más repetido es clasificar «Deforestación» como «Agricultura» (22 de 71 errores). Esa confusión es el punto de partida para revisar etiquetas o ampliar ejemplos de ambas clases.
+Confianza de las predicciones;El 98.3 % de las predicciones externas tienen confianza inferior a 0,6 (confianza media 0.359). Una proporción alta de predicciones poco confiables indica que el modelo no separa bien algunas clases.
+Comportamiento de la optimización;Se ejecutaron 5 trials en 5 folds. El mejor valor interno fue 0.4328 y el peor 0.3519 (amplitud 0.0809). La amplitud es pequeña: las configuraciones probadas producen resultados similares.

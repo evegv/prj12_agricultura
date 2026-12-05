@@ -1,0 +1,160 @@
+{
+  "id": "0d815e70-c637-4851-837a-f495dbeb3452",
+  "name": "midagri-07-actividad-agroindustrial-ministerio-de-desarrollo-agrario-y-riego",
+  "title": "MIDAGRI-07: Actividad Agroindustrial [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Contiene información estadística mensual de la actividad agroindustrial a nivel nacional, incluyendo el ingreso y utilización de materias primas, así como la producción y venta de productos agroindustriales según actividad productiva. La información permite analizar el comportamiento de la actividad agroindustrial y apoyar la toma de decisiones, la investigación y la reutilización de datos públicos.</p>\n\n<h3 data-end=\"1218\" data-section-id=\"1er8wux\" data-start=\"1194\">Cobertura Geográfica</h3>\n\n<p data-end=\"1224\" data-start=\"1220\">Perú</p>\n\n<h3 data-end=\"1248\" data-section-id=\"v3ujtd\" data-start=\"1226\">Cobertura Temporal</h3>\n\n<p data-end=\"1261\" data-start=\"1250\">2025 - 2026</p>\n\n<h3 data-end=\"1294\" data-section-id=\"8f831n\" data-start=\"1263\">Frecuencia de Actualización</h3>\n\n<p data-end=\"1303\" data-start=\"1296\">Mensual</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-07-actividad-agroindustrial-ministerio-de-desarrollo-agrario-y-riego",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mié, 06/10/2026 - 12:41",
+  "metadata_created": "Lun, 06/30/2025 - 18:10",
+  "metadata_modified": "Mié, 06/10/2026 - 12:41",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "b9ead6f7-3663-4f86-8a67-3deb2a695f5d",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/PRODUCCION%20Y%20VENTA%202024-2025.csv",
+      "description": "<p>Datos Agroindustriales: Producción y Venta de Productos Terminados 2023-2024 [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/10/2026 - 12:53",
+      "name": "MIDAGRI-07.01: Datos Agroindustriales: Producción y Venta de Productos Terminados 2023-2024 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "7.55 KB",
+      "created": "Lun, 06/30/2025 - 18:12",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/10/2026 - 12:53"
+    },
+    {
+      "id": "f6091982-b76d-41d0-bd73-eec2e41fbb5f",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/agroindustria_dataset_publicacion_2025_2026_pnda_pcm_sgtd_Resumen.xlsx",
+      "description": "<p>Rsumeen del Dataset - Recurso estructurado para consulta ciudadana y análisis estadístico, que presenta la información agroindustrial en formato tabular amigable para usuarios finales.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 06/15/2026 - 16:03",
+      "name": "MIDAGRI-07-02: Actividad Agroindustrial: Ingreso y Utilización de Materias Primas; y, Producción y Venta de Productos Terminados Ene - Dic 2025 - 2026 - Dataset [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "8.15 KB",
+      "created": "Lun, 06/30/2025 - 19:37",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 06/15/2026 - 16:03"
+    },
+    {
+      "id": "4b434571-1bae-42d2-81e8-3010e2299b45",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/agroindustria_dataset_publicacion_2025_2026_pnda_pcm_sgtd_DD.xlsx",
+      "description": "<p>Diccionario de Datos del recurso estructurado para consulta ciudadana y análisis estadístico, que presenta la información agroindustrial en formato tabular amigable para usuarios finales.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 06/15/2026 - 16:04",
+      "name": "MIDAGRI-07-03: Actividad Agroindustrial: Ingreso y Utilización de Materias Primas; y, Producción y Venta de Productos Terminados Ene - Dic 2025 - 2026 - DD [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "8.41 KB",
+      "created": "Lun, 06/30/2025 - 20:15",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 06/15/2026 - 16:04"
+    },
+    {
+      "id": "84b5c574-c0ea-4b1d-91d2-7a15c1e605e4",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/agroindustria_dataset_publicacion_2025_2026_pnda_pcm_sgtd.csv",
+      "description": "<p>Contiene información estadística mensual de la actividad agroindustrial a nivel nacional, incluyendo el ingreso y utilización de materias primas, así como la producción y venta de productos agroindustriales según actividad productiva. La información permite analizar el comportamiento de la actividad agroindustrial y apoyar la toma de decisiones, la investigación y la reutilización de datos públicos.</p>\n\n<h3 data-end=\"796\" data-section-id=\"nni37a\" data-start=\"780\">Organización</h3>\n\n<p data-end=\"848\" data-start=\"798\">Ministerio de Desarrollo Agrario y Riego - MIDAGRI</p>\n\n<h3 data-end=\"1049\" data-section-id=\"1jgwx0k\" data-start=\"1037\">Temática</h3>\n\n<p data-end=\"1078\" data-start=\"1051\">Agricultura y Agroindustria</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/10/2026 - 12:52",
+      "name": "MIDAGRI-07-01: Actividad Agroindustrial: Ingreso y Utilización de Materias Primas; y, Producción y Venta de Productos Terminados Ene - Dic 2025 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "262.68 KB",
+      "created": "Lun, 06/30/2025 - 20:24",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/10/2026 - 12:52"
+    },
+    {
+      "id": "25a9034b-16b2-4f9c-b6f2-7c39bc0f0cff",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Diccionario_Datos_MIDAGRI_PNDA_2026.xlsx",
+      "description": "<p>Documento consolidado que contiene el diccionario de datos y metadatos de los datasets publicados por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI) en la Plataforma Nacional de Datos Abiertos (PNDA), elaborado como parte del proceso de fortalecimiento de la calidad, interoperabilidad y estandarización de datos institucionales.</p>\n",
+      "format": ".xlsx",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 21:02",
+      "name": "MIDAGRI-07.00: Diccionario de Datos y Metadatos de Datasets Publicados en la PNDA - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "95.57 KB",
+      "created": "Lun, 05/25/2026 - 11:06",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 21:02"
+    },
+    {
+      "id": "45556218-a117-4e0c-aa7e-75a3bda2ca14",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/dataset_agroindustrial_ica_pnda.csv",
+      "description": "<p data-end=\"660\" data-start=\"645\"><strong data-end=\"660\" data-start=\"645\">Descripción</strong></p>\n\n<blockquote data-end=\"842\" data-start=\"661\">\n<p data-end=\"842\" data-start=\"663\">Información estadística de producción, venta, ingreso y utilización de productos agroindustriales de la Región Ica, organizada por actividad económica, producto y período mensual.</p>\n</blockquote>\n\n<p data-end=\"855\" data-start=\"844\"><strong data-end=\"855\" data-start=\"844\">Entidad</strong></p>\n\n<blockquote data-end=\"908\" data-start=\"856\">\n<p data-end=\"908\" data-start=\"858\">Ministerio de Desarrollo Agrario y Riego (MIDAGRI)</p>\n</blockquote>\n\n<p data-end=\"929\" data-start=\"910\"><strong data-end=\"929\" data-start=\"910\">Unidad Orgánica</strong></p>\n\n<blockquote data-end=\"1012\" data-start=\"930\">\n<p data-end=\"1012\" data-start=\"932\">Dirección General de Estadística, Seguimiento y Evaluación de Políticas (DGESEP)</p>\n</blockquote>\n\n<p data-end=\"1038\" data-start=\"1014\"><strong data-end=\"1038\" data-start=\"1014\">Cobertura Geográfica</strong></p>\n\n<blockquote data-end=\"1051\" data-start=\"1039\">\n<p data-end=\"1051\" data-start=\"1041\">Región Ica</p>\n</blockquote>\n\n<p data-end=\"1069\" data-start=\"1053\"><strong data-end=\"1069\" data-start=\"1053\">Periodicidad</strong></p>\n\n<blockquote data-end=\"1077\" data-start=\"1070\">\n<p data-end=\"1077\" data-start=\"1072\">2010 - 2026</p>\n\n<p data-end=\"1077\" data-start=\"1072\">Mensual</p>\n</blockquote>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 06/15/2026 - 16:59",
+      "name": "MIDAGRI-07.02.R: Actividad Agroindustrial: Ingreso y Utilización de Materias Primas; y, Producción y Venta de Productos Terminados de ICA 2010 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "991.81 KB",
+      "created": "Mar, 01/21/2025 - 20:45",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 06/15/2026 - 16:59"
+    },
+    {
+      "id": "fc2d05ca-a11c-4225-a120-c2b4aba41895",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/datos_salidas_ventas_agroindustrial_ICA.csv",
+      "description": "<p>Datos de salida o venta agroindustrial de ICA 2010 - 2024 [Ministerio de Desarrollo Agrario y Riego - MIDAGRI]</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 06/15/2026 - 15:20",
+      "name": "MIDAGRI-07-02: Datos de salida o venta agroindustrial de ICA 2010 - 2024 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "33.08 KB",
+      "created": "Mar, 01/21/2025 - 20:47",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 06/15/2026 - 15:20"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    },
+    {
+      "id": "ae23eeb7-2967-4a9a-81da-bef04b3cf40a",
+      "vocabulary_id": "2",
+      "name": "Producción"
+    },
+    {
+      "id": "0bd35ae9-04fe-4ca2-b66c-163c3dbb5f49",
+      "vocabulary_id": "2",
+      "name": "venta"
+    },
+    {
+      "id": "cd7f16f9-1650-4125-88c5-358b954f3903",
+      "vocabulary_id": "2",
+      "name": "Materias primas"
+    },
+    {
+      "id": "813ac013-0d13-45d5-85a2-05cd29025bfe",
+      "vocabulary_id": "2",
+      "name": "Utilización"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "f289a3eb-c0d7-4277-9d5d-f64e45ede4c1",
+  "name": "midagri-17-seguro-agrícola-catastrófico-sac-campañas-2009-2010-2025-2026-ministerio-de",
+  "title": "MIDAGRI-17: Seguro Agrícola Catastrófico (SAC), campañas 2009-2010 a 2025-2026 [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Conjunto de datos histórico consolidado del Seguro Agrícola Catastrófico (SAC) , que contiene&nbsp;registros de siniestralidad e indemni zaciones, así&nbsp;como, información por campaña&nbsp;agrícola, departamento y empresa aseguradora sobre primas, tasas, suma asegurada por hectárea, costo por hectárea, superficie asegurada, productores asegurados, valores asegurados, cultivos asegurados, indemnizaciones, hectáreas indemnizadas, índice de siniestralidad, disparador y beneficiarios.</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-17-seguro-agr%C3%ADcola-catastr%C3%B3fico-sac-campa%C3%B1as-2009-2010-2025-2026-ministerio-de",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Lun, 08/24/2026 - 16:16",
+  "metadata_created": "Lun, 08/17/2026 - 12:23",
+  "metadata_modified": "Lun, 08/24/2026 - 16:16",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "7688bd84-bbd4-4a31-b026-1056c74350f0",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Consolidado_todas_%20las_campa%C3%B1as_agricolas_sac_0.csv",
+      "description": "<p>Conjunto de datos histórico consolidado del Seguro Agrícola Catastrófico (SAC) correspondiente a campañas agrícolas, que contiene información por campaña, departamento y empresa aseguradora sobre primas, tasas, suma asegurada por hectárea, costo por hectárea, superficie asegurada, productores asegurados, valores asegurados, cultivos asegurados, indemnizaciones, hectáreas indemnizadas, índice de siniestralidad, disparador y beneficiarios.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 08/24/2026 - 16:06",
+      "name": "MIDAGRI-17: 17.01.01 - Consolidado todas las Campañas Agricolas SAC [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "97.97 KB",
+      "created": "Lun, 08/17/2026 - 12:28",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 08/24/2026 - 16:06"
+    },
+    {
+      "id": "311ad6c9-2580-4658-b942-93bdd82cb993",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Siniestralidad_SAC_todas_las_campa%C3%B1as.csv",
+      "description": "<p>Conjunto de datos históricos que contiene registros de siniestralidad e indemnizaciones del SAC, con desagregación por campaña agrícola y ámbito territorial, e información sobre:<br />\n&nbsp;&nbsp; &nbsp;Cultivos&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Superficie indemnizada&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Rendimientos&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Suma asegurada&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Causas de siniestro&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Montos indemnizados&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Beneficiarios&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Tipo de cobertura&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Condición de priorización del cultivo.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Lun, 08/24/2026 - 16:07",
+      "name": "MIDAGRI-17: 17.02.01 - Siniestralidad SAC todas las Campañas [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "3.06 MB",
+      "created": "Lun, 08/17/2026 - 12:32",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 08/24/2026 - 16:07"
+    },
+    {
+      "id": "627683ce-4dc2-4360-949d-12fbf8c393a9",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Diccionario_Datos_Consolidado_TodaslasCampa%C3%B1asAgricolas_SAC%20-%201%20%281%29_0.xlsx",
+      "description": "<p>Diccionario de Datos del conjunto de datos histórico consolidado del Seguro Agrícola Catastrófico (SAC) correspondiente a todas las campañas agrícolas, que contiene información por campaña, departamento y empresa aseguradora sobre primas, tasas, suma asegurada por hectárea, costo por hectárea, superficie asegurada, productores asegurados, valores asegurados, cultivos asegurados, indemnizaciones, hectáreas indemnizadas, índice de siniestralidad, disparador y beneficiarios.</p>\n",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Lun, 08/24/2026 - 16:15",
+      "name": "MIDAGRI-17: 17.01.02 - Consolidado todas las Campañas Agricolas SAC - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "14.23 KB",
+      "created": "Lun, 08/17/2026 - 12:52",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 08/24/2026 - 16:15"
+    },
+    {
+      "id": "6df1ba0d-a9ac-4925-8f66-f2a3513ea871",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Diccionario_Datos_Siniestralidad_SAC%20-%202.xlsx",
+      "description": "<p>Diccionario de Datos del conjunto de datos históricos que contiene registros de siniestralidad e indemnizaciones del SAC, con desagregación por campaña agrícola y ámbito territorial, e información sobre:<br />\n&nbsp;&nbsp; &nbsp;Cultivos&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Superficie indemnizada&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Rendimientos&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Suma asegurada&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Causas de siniestro&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Montos indemnizados&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Beneficiarios&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Tipo de cobertura&nbsp;<br />\n&nbsp;&nbsp; &nbsp;Condición de priorización del cultivo.</p>\n",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Lun, 08/24/2026 - 16:07",
+      "name": "MIDAGRI-17: 17.02.02 - Siniestralidad SAC todas las Campañas - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "14.12 KB",
+      "created": "Lun, 08/17/2026 - 12:54",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 08/24/2026 - 16:07"
+    },
+    {
+      "id": "52d47492-ee13-488b-a3fd-369e30074582",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Guia_Ciudadana_SAC_Datos_Abiertos_MIDAGRI.pdf",
+      "description": "",
+      "format": "pdf",
+      "state": "Active",
+      "revision_timestamp": "Lun, 08/24/2026 - 16:16",
+      "name": "MIDAGRI-17: 17.01.03 - Consolidado todas las Campañas Agricolas SAC - Guia [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/pdf",
+      "size": "414.36 KB",
+      "created": "Lun, 08/24/2026 - 16:16",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Lun, 08/24/2026 - 16:16"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    },
+    {
+      "id": "cd4dfb7e-ffc6-415f-a767-6d4c266d3c82",
+      "vocabulary_id": "2",
+      "name": "Transparencia"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

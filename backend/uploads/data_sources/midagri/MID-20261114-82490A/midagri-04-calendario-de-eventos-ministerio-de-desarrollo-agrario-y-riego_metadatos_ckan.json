@@ -1,0 +1,65 @@
+{
+  "id": "8bc50951-7976-4f5c-a26e-352a798dd905",
+  "name": "midagri-04-calendario-de-eventos-ministerio-de-desarrollo-agrario-y-riego",
+  "title": "MIDAGRI-04. Calendario de Eventos [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Calendario de Eventos&nbsp;[Ministerio de DesarrolLo Agrario y Riego - MIDAGRI]</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-04-calendario-de-eventos-ministerio-de-desarrollo-agrario-y-riego",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mar, 06/16/2026 - 14:49",
+  "metadata_created": "Mar, 07/01/2025 - 15:11",
+  "metadata_modified": "Mar, 06/16/2026 - 14:49",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "1637bf0d-b23e-4989-8d57-96fe9bd5c31b",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/dataset_calendario_eventos_pnda_2024_2026.csv",
+      "description": "<p data-end=\"657\" data-start=\"342\">Conjunto de datos que contiene la programación de eventos agrarios, agroindustriales, ferias, festivales, capacitaciones, ruedas de negocio, exposiciones, campañas, seminarios y otras actividades promovidas o registradas por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI) y sus dependencias a nivel nacional.</p>\n\n<p data-end=\"1017\" data-start=\"659\">La información permite conocer la fecha, ubicación, tipo de evento, entidad organizadora y características principales de las actividades desarrolladas en el sector agrario, contribuyendo a la transparencia, difusión de actividades institucionales y aprovechamiento de oportunidades por parte de productores, empresas, investigadores y ciudadanía en general.</p>\n\n<h3 data-end=\"1271\" data-section-id=\"1er8wux\" data-start=\"1247\">Cobertura Geográfica</h3>\n\n<p data-end=\"1309\" data-start=\"1272\">Perú</p>\n\n<h3 data-end=\"1333\" data-section-id=\"v3ujtd\" data-start=\"1311\">Cobertura Temporal</h3>\n\n<p data-end=\"1367\" data-start=\"1334\">2024 – 2026</p>\n\n<h3 data-end=\"1400\" data-section-id=\"8f831n\" data-start=\"1369\">Frecuencia de Actualización</h3>\n\n<p data-end=\"1408\" data-start=\"1401\">Anual&nbsp;-&nbsp;Mensual</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 06/16/2026 - 13:10",
+      "name": " MIDAGRI-04.1: Calendario de Eventos 2024 - 2026 [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "2.41 MB",
+      "created": "Mar, 07/01/2025 - 15:13",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 06/16/2026 - 13:10"
+    },
+    {
+      "id": "00ad6145-562f-4c6a-be82-d397d6167d2a",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/diccionario_datos_calendario_eventos_pnda_2024_2026.csv",
+      "description": "<p data-end=\"657\" data-start=\"342\">Diccionario de datos del conjunto de datos que contiene la programación de eventos agrarios, agroindustriales, ferias, festivales, capacitaciones, ruedas de negocio, exposiciones, campañas, seminarios y otras actividades promovidas o registradas por el Ministerio de Desarrollo Agrario y Riego (MIDAGRI) y sus dependencias a nivel nacional.</p>\n\n<p data-end=\"1017\" data-start=\"659\">La información permite conocer la fecha, ubicación, tipo de evento, entidad organizadora y características principales de las actividades desarrolladas en el sector agrario, contribuyendo a la transparencia, difusión de actividades institucionales y aprovechamiento de oportunidades por parte de productores, empresas, investigadores y ciudadanía en general.</p>\n",
+      "format": ".csv",
+      "state": "Active",
+      "revision_timestamp": "Mar, 06/16/2026 - 14:54",
+      "name": "MIDAGRI-04.02: Calendario de Eventos, periodo 2024-2026 - Diccionario de Datos [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "text/csv",
+      "size": "2.58 KB",
+      "created": "Mar, 06/16/2026 - 14:49",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mar, 06/16/2026 - 14:54"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

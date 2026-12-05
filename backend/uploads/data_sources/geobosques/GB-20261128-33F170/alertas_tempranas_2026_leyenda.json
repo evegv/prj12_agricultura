@@ -1,0 +1,37 @@
+{
+  "layers": [
+    {
+      "layerId": 0,
+      "layerName": "Alertas tempranas 2026",
+      "layerType": "Raster Layer",
+      "minScale": 0,
+      "maxScale": 0,
+      "legend": [
+        {
+          "label": "Última semana",
+          "url": "537643ac6fee08dce3ada3c42bd2622b",
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAP0lEQVQ4je3UsQ0AIBBCUS5hK+d3rrPShBrs7g/wCgqIcPwGNnY7UGGVgKk4oB19QhvQjwFDGtDvbXj/LAamOhvmA44eiyg0AAAAAElFTkSuQmCC",
+          "contentType": "image/png",
+          "groupId": "0",
+          "height": 20,
+          "width": 20
+        },
+        {
+          "label": "Acumulado",
+          "url": "a6d8d4df87d0964ffc3dac8eda262152",
+          "imageData": "iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAPklEQVQ4jWNhoDJgoZ2Baf//U2TSLEZGVAOpBFhGDaQYsFBuBCoYNZBywEIFM1DAqIGUA0QYQssz6hlIJQAAO8cD7RkITsoAAAAASUVORK5CYII=",
+          "contentType": "image/png",
+          "groupId": "0",
+          "height": 20,
+          "width": 20
+        }
+      ],
+      "legendGroups": [
+        {
+          "id": "0",
+          "heading": ""
+        }
+      ]
+    }
+  ]
+}

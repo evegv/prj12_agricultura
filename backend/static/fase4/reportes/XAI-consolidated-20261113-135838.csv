@@ -1,0 +1,23 @@
+﻿Módulo XAI · Fase 4;Informe consolidado · 16 explicaciones
+Generado;2026-11-13 13:58 UTC
+
+Explicación;Modelo;Imagen;Método;Clase real;Predicción;Confianza;Acierto;Fidelidad;Estabilidad;Dispersión (Gini);IoU;Dice;Estado de localización
+XAI-20261113-135810;mobilenet_v3_large;IMG-002-00071;Grad-CAM++;Agricultura;Agricultura;0.4776;True;0.0035;0.9401;0.2194;0.0556;0.1053;con_referencia
+XAI-20261113-135812;mobilenet_v3_large;IMG-002-00075;Grad-CAM++;Agricultura;Agricultura;0.4066;True;-0.004;0.7911;0.2743;;;sin_referencia
+XAI-20261113-135813;mobilenet_v3_large;IMG-002-00080;Grad-CAM++;Agricultura;Agricultura;0.4789;True;-0.0018;0.8463;0.4132;;;sin_referencia
+XAI-20261113-135815;mobilenet_v3_large;IMG-002-00004;Grad-CAM++;Bosque;Bosque;0.3726;True;0.0016;0.8099;0.2963;;;sin_referencia
+XAI-20261113-135816;mobilenet_v3_large;IMG-002-00006;Grad-CAM++;Bosque;Bosque;0.3988;True;0.0341;0.5952;0.3059;;;sin_referencia
+XAI-20261113-135818;mobilenet_v3_large;IMG-002-00011;Grad-CAM++;Bosque;Bosque;0.4921;True;0.1016;0.7734;0.2146;;;sin_referencia
+XAI-20261113-135819;mobilenet_v3_large;IMG-002-00095;Grad-CAM++;Cuerpos de agua;Agricultura;0.4762;False;0.0752;0.8206;0.3176;;;sin_referencia
+XAI-20261113-135821;mobilenet_v3_large;IMG-002-00100;Grad-CAM++;Cuerpos de agua;Agricultura;0.4102;False;-0.0088;0.867;0.2857;;;sin_referencia
+XAI-20261113-135822;mobilenet_v3_large;IMG-002-00107;Grad-CAM++;Cuerpos de agua;Agricultura;0.4473;False;0.0328;0.8529;0.3133;;;sin_referencia
+XAI-20261113-135823;mobilenet_v3_large;IMG-002-00044;Grad-CAM++;Deforestación;Agricultura;0.3242;False;-0.0309;0.9199;0.2864;;;sin_referencia
+XAI-20261113-135825;mobilenet_v3_large;IMG-002-00054;Grad-CAM++;Deforestación;Agricultura;0.3168;False;-0.0098;0.9098;0.3511;;;sin_referencia
+XAI-20261113-135826;mobilenet_v3_large;IMG-002-00055;Grad-CAM++;Deforestación;Agricultura;0.3492;False;-0.0064;0.8521;0.3103;;;sin_referencia
+XAI-20261113-135828;mobilenet_v3_large;IMG-002-00114;Grad-CAM++;Suelo desnudo;Bosque;0.2734;False;-0.0206;0.7151;0.2757;;;sin_referencia
+XAI-20261113-135829;mobilenet_v3_large;IMG-002-00117;Grad-CAM++;Suelo desnudo;Bosque;0.3976;False;0.0071;0.8659;0.2533;;;sin_referencia
+XAI-20261113-135832;mobilenet_v3_large;IMG-002-00110;Grad-CAM++;Suelo desnudo;Bosque;0.2331;False;0.0071;0.7503;0.3702;;;sin_referencia
+XAI-20261113-135833;mobilenet_v3_large;IMG-002-00071;Grad-CAM++;Agricultura;Agricultura;0.4217;True;0.0516;0.6514;0.2575;;;sin_referencia
+
+Comparación;Modelo A;Modelo B;Pearson;SSIM;IoU;Coseno
+IMG-002-00071;3;1;0.3735;0.1628;0.1318;0.8962

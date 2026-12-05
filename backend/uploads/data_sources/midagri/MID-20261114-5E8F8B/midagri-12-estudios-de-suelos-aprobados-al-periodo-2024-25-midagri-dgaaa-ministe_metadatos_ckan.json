@@ -1,0 +1,50 @@
+{
+  "id": "b410b2e7-f80f-464f-8694-123a44d5bc7d",
+  "name": "midagri-12-estudios-de-suelos-aprobados-al-periodo-2024-25-midagri-dgaaa-ministerio-de",
+  "title": "MIDAGRI-12: Estudios de Suelos Aprobados al Periodo 2024-25 MIDAGRI-DGAAA [Ministerio de Desarrollo Agrario y Riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-pddl/",
+  "notes": "<p>Estudios de Suelos Aprobados al Periodo 2024-25 MIDAGRI-DGAAA</p>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-12-estudios-de-suelos-aprobados-al-periodo-2024-25-midagri-dgaaa-ministerio-de",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Jue, 06/04/2026 - 11:26",
+  "metadata_created": "Jue, 01/29/2026 - 15:56",
+  "metadata_modified": "Jue, 06/04/2026 - 11:26",
+  "creator_user_id": "99b76b85-7cc1-4fee-8642-3b44e2daf103",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "55be3a99-2ce1-44b6-92b2-1af12dabcf6c",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/Estudios_aprobados_periodo_2024-2025.xlsx",
+      "description": "<p>MIDAGRI-12.01: Estudios de Suelos Aprobados al Periodo 2024-25 MIDAGRI-DGAAA [Ministerio de Desarrollo Agrario y Riego]</p>\n",
+      "format": "xlsx",
+      "state": "Active",
+      "revision_timestamp": "Jue, 06/04/2026 - 11:27",
+      "name": "MIDAGRI-12.01: Estudios de Suelos Aprobados al Periodo 2024-25 MIDAGRI-DGAAA [Ministerio de Desarrollo Agrario y Riego]",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "size": "41.46 KB",
+      "created": "Jue, 01/29/2026 - 15:57",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Jue, 06/04/2026 - 11:27"
+    }
+  ],
+  "tags": [
+    {
+      "id": "649a08cf-6d85-4cae-99ce-7bb56d37f434",
+      "vocabulary_id": "2",
+      "name": "PAIS"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

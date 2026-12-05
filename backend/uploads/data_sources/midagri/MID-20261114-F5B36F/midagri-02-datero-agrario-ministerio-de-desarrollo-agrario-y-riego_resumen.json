@@ -1,0 +1,64 @@
+{
+  "registros": 6,
+  "columnas": [
+    "AãO",
+    "MES",
+    "MODULOS",
+    "CONSULTAS",
+    "USUARIOS",
+    "OPERADOR"
+  ],
+  "muestra": [
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "PRECIO",
+      "CONSULTAS": "6371",
+      "USUARIOS": "822",
+      "OPERADOR": "MOVISTAR"
+    },
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "CLIMA",
+      "CONSULTAS": "408",
+      "USUARIOS": "93",
+      "OPERADOR": "MOVISTAR"
+    },
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "AGUA",
+      "CONSULTAS": "27",
+      "USUARIOS": "15",
+      "OPERADOR": "MOVISTAR"
+    },
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "PRECIO",
+      "CONSULTAS": "161",
+      "USUARIOS": "93",
+      "OPERADOR": "BITEL"
+    },
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "CLIMA",
+      "CONSULTAS": "28",
+      "USUARIOS": "15",
+      "OPERADOR": "BITEL"
+    },
+    {
+      "AãO": "2020",
+      "MES": "ABRIL",
+      "MODULOS": "AGUA",
+      "CONSULTAS": "2",
+      "USUARIOS": "2",
+      "OPERADOR": "BITEL"
+    }
+  ],
+  "hoja": "abril",
+  "formato": "xlsx",
+  "error_lectura": null
+}

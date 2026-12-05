@@ -1,0 +1,50 @@
+{
+  "id": "025d5100-b5bd-4b59-b6e6-efab7784c3da",
+  "name": "midagri-10-seguro-agrícola-catastrófico-campaña-agrícola-2023-2024-ministerio-de-desarrollo",
+  "title": "MIDAGRI-10: Seguro Agrícola Catastrófico - Campaña Agrícola 2023-2024 [Ministerio de desarrollo agrario y riego]",
+  "maintainer": "Plataforma Nacional de Datos Abiertos ",
+  "maintainer_email": "gmaquera@pcm.gob.pe",
+  "license_title": "http://opendefinition.org/licenses/odc-by/",
+  "notes": "<p>Se&nbsp;presenta&nbsp;la&nbsp;materia&nbsp;asegurada&nbsp;de la&nbsp;Campaña&nbsp;2023&nbsp;- 2024, del&nbsp;Seguro&nbsp;Agrícola&nbsp;Catastrófico.</p>\n\n<p>En el cual se podrán encontrar los siguientes datos por cada una&nbsp;de las Regiones a nivel nacional:</p>\n\n<ul>\n\t<li>Compañía de Seguros que cobertura la Región beneficiaria.</li>\n\t<li>Prima Total asociado a la Región beneficiaria.</li>\n\t<li>Suma asegurada para cada Región beneficiaria.</li>\n\t<li>Valores asegurados para cada Región beneficiaria.</li>\n</ul>\n",
+  "url": "https://www.datosabiertos.gob.pe/dataset/midagri-10-seguro-agr%C3%ADcola-catastr%C3%B3fico-campa%C3%B1a-agr%C3%ADcola-2023-2024-ministerio-de-desarrollo",
+  "state": "Active",
+  "private": true,
+  "revision_timestamp": "Mié, 06/03/2026 - 20:27",
+  "metadata_created": "Jue, 11/30/2023 - 15:11",
+  "metadata_modified": "Mié, 06/03/2026 - 20:27",
+  "creator_user_id": "99adce0b-1845-4e16-b4cd-044cf1f89505",
+  "type": "Dataset",
+  "resources": [
+    {
+      "id": "2ed3080d-8044-4402-9a91-2578e617d3e1",
+      "revision_id": "",
+      "url": "https://www.datosabiertos.gob.pe/sites/default/files/DATOS%20ABIERTOS%20-%20SAC%20-%20MATERIA%20ASEGURADA%20-%20CAMPA%C3%91A%202023-2024._1.csv",
+      "description": "<p>Se presenta la información del Seguro Agrícola Catastrófico&nbsp;para la campaña agricola&nbsp;del 2023 - 2024, en la cobertura de siniestros para la campaña.</p>\n",
+      "format": "csv",
+      "state": "Active",
+      "revision_timestamp": "Mié, 06/03/2026 - 20:28",
+      "name": "MIDAGRI-10.01: Seguro Agrícola Catastrófico - Campaña 2023 - 2024 [Ministerio de desarrollo agrario y riego]",
+      "mimetype": "text/csv",
+      "size": "10.81 KB",
+      "created": "Jue, 11/30/2023 - 15:20",
+      "resource_group_id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "last_modified": "Date changed  Mié, 06/03/2026 - 20:28"
+    }
+  ],
+  "tags": [
+    {
+      "id": "769aac16-320e-4b79-a9b9-c672a5817952",
+      "vocabulary_id": "2",
+      "name": "Poder ejecutivo"
+    }
+  ],
+  "groups": [
+    {
+      "description": "",
+      "id": "4323737b-f7fe-433d-a21d-c7a2ab3f736d",
+      "image_display_url": "",
+      "title": "Ministerio de Desarrollo Agrario y Riego - MIDAGRI",
+      "name": "group/ministerio-de-desarrollo-agrario-y-riego-midagri"
+    }
+  ]
+}

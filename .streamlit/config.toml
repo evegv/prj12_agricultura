@@ -1,0 +1,26 @@
+[global]
+# Las dependencias viven en .pylibs (no en site-packages), por lo que Streamlit
+# deduce que es un checkout de desarrollo y rechaza --server.port. Se desactiva
+# explicitamente: los archivos estaticos del wheel ya estan presentes.
+developmentMode = false
+
+[theme]
+base = "light"
+primaryColor = "#2d6a4f"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f7f4"
+textColor = "#1b1b1b"
+
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+runOnSave = false
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"

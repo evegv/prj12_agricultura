@@ -1,0 +1,26 @@
+﻿Módulo XAI · Fase 4;Informe consolidado · 19 explicaciones
+Generado;2026-11-07 23:14 UTC
+
+Explicación;Modelo;Imagen;Método;Clase real;Predicción;Confianza;Acierto;Fidelidad;Estabilidad;Dispersión (Gini);IoU;Dice;Estado de localización
+XAI-20261107-225924;efficientnet_b0;IMG-002-00071;Grad-CAM++;Agricultura;Agricultura;0.9984;True;0.159;0.0532;0.2455;0.0177;0.0347;con_referencia
+XAI-20261107-225927;efficientnet_b0;IMG-002-00075;Grad-CAM++;Agricultura;Agricultura;0.9806;True;0.0273;0.4236;0.1862;;;sin_referencia
+XAI-20261107-225930;efficientnet_b0;IMG-002-00080;Grad-CAM++;Agricultura;Agricultura;0.9638;True;0.0848;0.582;0.2924;;;sin_referencia
+XAI-20261107-225932;efficientnet_b0;IMG-002-00006;Grad-CAM++;Bosque;Bosque;0.8755;True;-0.1463;0.6015;0.2305;;;sin_referencia
+XAI-20261107-225935;efficientnet_b0;IMG-002-00011;Grad-CAM++;Bosque;Bosque;0.9677;True;0.0478;0.1338;0.4158;;;sin_referencia
+XAI-20261107-225938;efficientnet_b0;IMG-002-00020;Grad-CAM++;Bosque;Bosque;0.996;True;0.0291;0.0896;0.2232;;;sin_referencia
+XAI-20261107-225941;efficientnet_b0;IMG-002-00095;Grad-CAM++;Cuerpos de agua;Cuerpos de agua;0.9698;True;-0.0337;0.4824;0.3794;;;sin_referencia
+XAI-20261107-225944;efficientnet_b0;IMG-002-00100;Grad-CAM++;Cuerpos de agua;Cuerpos de agua;0.9488;True;0.0657;0.4794;0.3091;;;sin_referencia
+XAI-20261107-225946;efficientnet_b0;IMG-002-00107;Grad-CAM++;Cuerpos de agua;Cuerpos de agua;0.7141;True;0.0022;0.473;0.309;;;sin_referencia
+XAI-20261107-225949;efficientnet_b0;IMG-002-00044;Grad-CAM++;Deforestación;Deforestación;0.9526;True;0.0147;0.4009;0.1856;;;sin_referencia
+XAI-20261107-225951;efficientnet_b0;IMG-002-00048;Grad-CAM++;Deforestación;Deforestación;0.9809;True;0.1453;0.4227;0.2318;;;sin_referencia
+XAI-20261107-225954;efficientnet_b0;IMG-002-00054;Grad-CAM++;Deforestación;Deforestación;0.9543;True;0.0513;0.1989;0.3519;;;sin_referencia
+XAI-20261107-225957;efficientnet_b0;IMG-002-00114;Grad-CAM++;Suelo desnudo;Suelo desnudo;0.3924;True;-0.0044;0.5825;0.3457;;;sin_referencia
+XAI-20261107-230000;efficientnet_b0;IMG-002-00117;Grad-CAM++;Suelo desnudo;Suelo desnudo;0.4943;True;0.0195;0.5297;0.3018;;;sin_referencia
+XAI-20261107-230002;efficientnet_b0;IMG-002-00116;Grad-CAM++;Suelo desnudo;Suelo desnudo;0.4761;True;-0.016;0.2591;0.2436;;;sin_referencia
+XAI-20261107-230004;mobilenet_v3_large;IMG-002-00071;Grad-CAM++;Agricultura;Agricultura;0.2752;True;0.0129;0.9515;0.2637;;;sin_referencia
+XAI-20261107-230006;mobilenet_v3_large;IMG-002-00071;Grad-CAM++;Agricultura;Bosque;0.3089;False;-0.0175;0.793;0.2245;;;sin_referencia
+XAI-20261107-230052;mobilenet_v3_large;IMG-002-00006;Grad-CAM++;Bosque;Bosque;0.3473;True;0.0278;0.8752;0.2859;;;sin_referencia
+XAI-20261107-231355;efficientnet_b0;IMG-002-00075;Grad-CAM++;Agricultura;Agricultura;0.9806;True;0.0273;0.4236;0.1862;;;sin_referencia
+
+Comparación;Modelo A;Modelo B;Pearson;SSIM;IoU;Coseno
+IMG-002-00071;11;6;-0.2029;-0.0209;0.0;0.7964

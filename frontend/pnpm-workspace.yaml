@@ -1,0 +1,5 @@
+# El sandbox de este equipo no permite que pnpm lance scripts de instalación
+# (spawn con tuberías: EPERM), por eso se instala con --ignore-scripts.
+# El enlazador "hoisted" evita dependencias rotas con el empaquetado simbólico.
+nodeLinker: hoisted
+verifyDepsBeforeRun: false

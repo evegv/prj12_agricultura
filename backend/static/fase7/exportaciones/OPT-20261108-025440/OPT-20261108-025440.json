@@ -1,0 +1,442 @@
+{
+  "study": {
+    "id": 11,
+    "code": "OPT-20261108-025440",
+    "name": "Comparación de muestreadores · TPE",
+    "description": "Estudio de evidencia para la documentación de la fase 7",
+    "objective_code": "sklearn_proxy",
+    "model_code": "efficientnet_b0",
+    "dataset_id": 2,
+    "experiment_id": null,
+    "metric": "f1_macro",
+    "direction": "maximize",
+    "max_trials": 10,
+    "timeout_s": null,
+    "seed": 42,
+    "sampler": "tpe",
+    "sampler_params": {
+      "n_startup_trials": 2
+    },
+    "pruner": "median",
+    "pruner_params": {
+      "n_warmup_steps": 1,
+      "n_startup_trials": 1
+    },
+    "validation": {
+      "note": "Fold 1 reservado",
+      "protocol": "holdout_fold"
+    },
+    "status": "completado",
+    "best_value": 0.2948717948717949,
+    "best_trial": 3,
+    "trials_planned": 10,
+    "elapsed_s": 8.38
+  },
+  "search_space": [
+    {
+      "name": "n_estimators",
+      "param_type": "int",
+      "low": 20.0,
+      "high": 160.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "max_depth",
+      "param_type": "int",
+      "low": 2.0,
+      "high": 14.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "min_samples_leaf",
+      "param_type": "int",
+      "low": 1.0,
+      "high": 8.0,
+      "step": null,
+      "choices": [],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    },
+    {
+      "name": "max_features",
+      "param_type": "categorical",
+      "low": null,
+      "high": null,
+      "step": null,
+      "choices": [
+        "sqrt",
+        "log2",
+        0.5
+      ],
+      "condition_param": null,
+      "condition_value": null,
+      "description": ""
+    }
+  ],
+  "statistics": {
+    "trials": 10,
+    "complete": 9,
+    "pruned": 1,
+    "failed": 0,
+    "running": 0,
+    "waiting": 0,
+    "best_value": 0.2948717948717949,
+    "worst_value": 0.18376068376068377,
+    "mean": 0.2628,
+    "median": 0.2726,
+    "std": 0.046,
+    "mean_duration_s": 0.84,
+    "total_duration_s": 7.65,
+    "best_trial": 3,
+    "best_params": {
+      "n_estimators": 22,
+      "max_depth": 5,
+      "min_samples_leaf": 3,
+      "max_features": 0.5
+    },
+    "direction": "maximize",
+    "note": "Las estadísticas describen únicamente los trials COMPLETE. Los trials PRUNED se detuvieron por estrategia y no son fallos; los FAIL sí requieren revisión."
+  },
+  "trials": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.18376068376068377,
+      "params": {
+        "n_estimators": 72,
+        "max_depth": 14,
+        "min_samples_leaf": 6,
+        "max_features": "sqrt"
+      },
+      "duration_s": 0.81,
+      "started_at": "2026-11-07T21:54:41.279650",
+      "finished_at": "2026-11-07T21:54:42.092149",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.2750689750727196
+      }
+    },
+    {
+      "number": 1,
+      "state": "COMPLETE",
+      "value": 0.2726495726495726,
+      "params": {
+        "n_estimators": 28,
+        "max_depth": 13,
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "duration_s": 0.48,
+      "started_at": "2026-11-07T21:54:42.154658",
+      "finished_at": "2026-11-07T21:54:42.639030",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22441879544372198
+      }
+    },
+    {
+      "number": 2,
+      "state": "COMPLETE",
+      "value": 0.18376068376068377,
+      "params": {
+        "n_estimators": 23,
+        "max_depth": 14,
+        "min_samples_leaf": 7,
+        "max_features": 0.5
+      },
+      "duration_s": 0.59,
+      "started_at": "2026-11-07T21:54:42.701528",
+      "finished_at": "2026-11-07T21:54:43.292020",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.2750689750727196
+      }
+    },
+    {
+      "number": 3,
+      "state": "COMPLETE",
+      "value": 0.2948717948717949,
+      "params": {
+        "n_estimators": 22,
+        "max_depth": 5,
+        "min_samples_leaf": 3,
+        "max_features": 0.5
+      },
+      "duration_s": 0.5,
+      "started_at": "2026-11-07T21:54:43.338889",
+      "finished_at": "2026-11-07T21:54:43.838888",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22681802580710425
+      }
+    },
+    {
+      "number": 4,
+      "state": "COMPLETE",
+      "value": 0.2948717948717949,
+      "params": {
+        "n_estimators": 25,
+        "max_depth": 3,
+        "min_samples_leaf": 3,
+        "max_features": 0.5
+      },
+      "duration_s": 0.44,
+      "started_at": "2026-11-07T21:54:43.885763",
+      "finished_at": "2026-11-07T21:54:44.323301",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22681802580710425
+      }
+    },
+    {
+      "number": 5,
+      "state": "COMPLETE",
+      "value": 0.2948717948717949,
+      "params": {
+        "n_estimators": 140,
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "max_features": 0.5
+      },
+      "duration_s": 1.17,
+      "started_at": "2026-11-07T21:54:44.370176",
+      "finished_at": "2026-11-07T21:54:45.542024",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22681802580710425
+      }
+    },
+    {
+      "number": 6,
+      "state": "COMPLETE",
+      "value": 0.2726495726495726,
+      "params": {
+        "n_estimators": 145,
+        "max_depth": 3,
+        "min_samples_leaf": 5,
+        "max_features": 0.5
+      },
+      "duration_s": 1.45,
+      "started_at": "2026-11-07T21:54:45.588891",
+      "finished_at": "2026-11-07T21:54:47.042018",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22441879544372198
+      }
+    },
+    {
+      "number": 7,
+      "state": "PRUNED",
+      "value": 0.0,
+      "params": {
+        "n_estimators": 61,
+        "max_depth": 7,
+        "min_samples_leaf": 8,
+        "max_features": 0.5
+      },
+      "duration_s": 0.12,
+      "started_at": "2026-11-07T21:54:47.088926",
+      "finished_at": "2026-11-07T21:54:47.213923",
+      "user_attrs": {
+        "pruned_at": 20
+      }
+    },
+    {
+      "number": 8,
+      "state": "COMPLETE",
+      "value": 0.2726495726495726,
+      "params": {
+        "n_estimators": 102,
+        "max_depth": 6,
+        "min_samples_leaf": 5,
+        "max_features": "sqrt"
+      },
+      "duration_s": 0.91,
+      "started_at": "2026-11-07T21:54:47.245141",
+      "finished_at": "2026-11-07T21:54:48.151427",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22441879544372198
+      }
+    },
+    {
+      "number": 9,
+      "state": "COMPLETE",
+      "value": 0.2948717948717949,
+      "params": {
+        "n_estimators": 44,
+        "max_depth": 9,
+        "min_samples_leaf": 2,
+        "max_features": "log2"
+      },
+      "duration_s": 1.17,
+      "started_at": "2026-11-07T21:54:48.208307",
+      "finished_at": "2026-11-07T21:54:49.380166",
+      "user_attrs": {
+        "cv_folds": 3,
+        "cv_std": 0.22681802580710425
+      }
+    }
+  ],
+  "importance": {
+    "available": true,
+    "items": [
+      {
+        "param": "min_samples_leaf",
+        "importance": 0.7429
+      },
+      {
+        "param": "max_depth",
+        "importance": 0.1949
+      },
+      {
+        "param": "max_features",
+        "importance": 0.0587
+      },
+      {
+        "param": "n_estimators",
+        "importance": 0.0036
+      }
+    ],
+    "method": "Mean Decrease Impurity (Optuna)",
+    "note": "La importancia mide cuánto contribuye cada hiperparámetro a la variación del objetivo según el evaluador de Optuna. No es una relación causal ni un efecto aislado: los hiperparámetros pueden estar correlacionados entre sí."
+  },
+  "best_configurations": {
+    "available": true,
+    "rows": [
+      {
+        "rank": 1,
+        "trial": 3,
+        "value": 0.294872,
+        "params": {
+          "n_estimators": 22,
+          "max_depth": 5,
+          "min_samples_leaf": 3,
+          "max_features": 0.5
+        },
+        "duration": 0.5,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 2,
+        "trial": 4,
+        "value": 0.294872,
+        "params": {
+          "n_estimators": 25,
+          "max_depth": 3,
+          "min_samples_leaf": 3,
+          "max_features": 0.5
+        },
+        "duration": 0.44,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 3,
+        "trial": 5,
+        "value": 0.294872,
+        "params": {
+          "n_estimators": 140,
+          "max_depth": 8,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "duration": 1.17,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 4,
+        "trial": 9,
+        "value": 0.294872,
+        "params": {
+          "n_estimators": 44,
+          "max_depth": 9,
+          "min_samples_leaf": 2,
+          "max_features": "log2"
+        },
+        "duration": 1.17,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 5,
+        "trial": 1,
+        "value": 0.27265,
+        "params": {
+          "n_estimators": 28,
+          "max_depth": 13,
+          "min_samples_leaf": 5,
+          "max_features": 0.5
+        },
+        "duration": 0.48,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 6,
+        "trial": 6,
+        "value": 0.27265,
+        "params": {
+          "n_estimators": 145,
+          "max_depth": 3,
+          "min_samples_leaf": 5,
+          "max_features": 0.5
+        },
+        "duration": 1.45,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 7,
+        "trial": 8,
+        "value": 0.27265,
+        "params": {
+          "n_estimators": 102,
+          "max_depth": 6,
+          "min_samples_leaf": 5,
+          "max_features": "sqrt"
+        },
+        "duration": 0.91,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 8,
+        "trial": 0,
+        "value": 0.183761,
+        "params": {
+          "n_estimators": 72,
+          "max_depth": 14,
+          "min_samples_leaf": 6,
+          "max_features": "sqrt"
+        },
+        "duration": 0.81,
+        "state": "COMPLETE"
+      },
+      {
+        "rank": 9,
+        "trial": 2,
+        "value": 0.183761,
+        "params": {
+          "n_estimators": 23,
+          "max_depth": 14,
+          "min_samples_leaf": 7,
+          "max_features": 0.5
+        },
+        "duration": 0.59,
+        "state": "COMPLETE"
+      }
+    ],
+    "note": "El ranking se ordena por el valor objetivo en la dirección del estudio."
+  },
+  "exported_at": "2026-11-07T21:55:03.660284",
+  "limitations": [
+    "La reproducibilidad no es absoluta: influyen el hardware, el paralelismo y las fuentes de aleatoriedad.",
+    "La importancia de hiperparámetros no demuestra causalidad.",
+    "Un trial PRUNED no es un fallo: fue detenido por la estrategia de pruning."
+  ]
+}
